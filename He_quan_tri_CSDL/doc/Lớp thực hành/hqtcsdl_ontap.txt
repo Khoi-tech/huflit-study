@@ -1,0 +1,148 @@
+--=======================================================================
+sqlplus / as sysdba 
+--=======================================================================
+SHOW PDBS;
+--=======================================================================
+ALTER PLUGGABLE DATABASE ORCLPDB OPEN;
+ALTER PLUGGABLE DATABASE ORCLPDB SAVE STATE; 
+ALTER SESSION SET CONTAINER = ORCLPDB;
+--=======================================================================
+CREATE USER sv_lab IDENTIFIED BY 123456;
+GRANT CONNECT, RESOURCE TO sv_lab; 
+GRANT UNLIMITED TABLESPACE TO sv_lab;
+--=======================================================================
+CREATE TABLE KHACH_HANG (
+    MA_KH       VARCHAR2(10) PRIMARY KEY,
+    TEN_KH      VARCHAR2(100) NOT NULL,
+    SO_DIEN_THOAI VARCHAR2(15),
+    DIA_CHI     VARCHAR2(200)
+);
+
+CREATE TABLE SAN_PHAM (
+    MA_SP       VARCHAR2(10) PRIMARY KEY,
+    TEN_SP      VARCHAR2(100) NOT NULL,
+    GIA         NUMBER(12, 2) NOT NULL,
+    SO_LUONG_TON NUMBER(6) DEFAULT 0
+);
+
+CREATE TABLE HOA_DON (
+    MA_HD       VARCHAR2(10) PRIMARY KEY,
+    MA_KH       VARCHAR2(10) NOT NULL,
+    MA_SP       VARCHAR2(10) NOT NULL,
+    SO_LUONG    NUMBER(6) NOT NULL,
+    NGAY_LAP    DATE DEFAULT SYSDATE,
+    
+    CONSTRAINT fk_hd_kh FOREIGN KEY (MA_KH) 
+        REFERENCES KHACH_HANG(MA_KH),
+        
+    CONSTRAINT fk_hd_sp FOREIGN KEY (MA_SP) 
+        REFERENCES SAN_PHAM(MA_SP)
+);
+--=======================================================================
+INSERT INTO KHACH_HANG (MA_KH, TEN_KH, SO_DIEN_THOAI, DIA_CHI) 
+VALUES ('KH01', 'Nguyen Van A', '0901234567', '123 Le Loi, TP.HCM');
+
+INSERT INTO KHACH_HANG (MA_KH, TEN_KH, SO_DIEN_THOAI, DIA_CHI) 
+VALUES ('KH02', 'Tran Thi B', '0912345678', '456 Nguyen Hue, TP.HCM');
+
+INSERT INTO KHACH_HANG (MA_KH, TEN_KH, SO_DIEN_THOAI, DIA_CHI) 
+VALUES ('KH03', 'Le Van C', '0923456789', '789 Dinh Tien Hoang, HN');
+
+
+INSERT INTO SAN_PHAM (MA_SP, TEN_SP, GIA, SO_LUONG_TON) 
+VALUES ('SP01', 'Laptop Dell Inspiron', 15000000, 10);
+
+INSERT INTO SAN_PHAM (MA_SP, TEN_SP, GIA, SO_LUONG_TON) 
+VALUES ('SP02', 'Chuot Khong Day Logitech', 350000, 50);
+
+INSERT INTO SAN_PHAM (MA_SP, TEN_SP, GIA, SO_LUONG_TON) 
+VALUES ('SP03', 'Ban Phim Co Akko', 1200000, 25);
+
+
+
+INSERT INTO HOA_DON (MA_HD, MA_KH, MA_SP, SO_LUONG, NGAY_LAP) 
+VALUES ('HD01', 'KH01', 'SP01', 1, TO_DATE('2026-06-01', 'YYYY-MM-DD'));
+
+INSERT INTO HOA_DON (MA_HD, MA_KH, MA_SP, SO_LUONG, NGAY_LAP) 
+VALUES ('HD02', 'KH01', 'SP02', 2, TO_DATE('2026-06-02', 'YYYY-MM-DD'));
+
+INSERT INTO HOA_DON (MA_HD, MA_KH, MA_SP, SO_LUONG, NGAY_LAP) 
+VALUES ('HD03', 'KH02', 'SP03', 1, TO_DATE('2026-06-03', 'YYYY-MM-DD'));
+
+
+COMMIT;
+
+SELECT * FROM KHACH_HANG;
+SELECT * FROM SAN_PHAM;
+SELECT * FROM HOA_DON;
+--=======================================================================
+-- CÂU 2: TRUY VẤN VỚI WINDOW FUNCTION
+--=======================================================================
+-- Hàm Sum : Hiển thị thông tin từng hóa đơn và cột tổng số lượng
+SELECT  MA_HD, MA_KH, NGAY_LAP, SO_LUONG,
+    SUM(SO_LUONG) OVER () AS TONG_SO_LUONG
+FROM HOA_DON;
+-- Hàm Max : Hiển thị thông tin từng hóa đơn và cột số lượng MAX
+SELECT  MA_HD, MA_KH, NGAY_LAP, SO_LUONG,
+    MAX(SO_LUONG) OVER () AS SO_LUONG_MAX
+FROM HOA_DON;
+-- Hàm Min : Hiển thị thông tin từng hóa đơn và cột số lượng MIN
+SELECT  MA_HD, MA_KH, NGAY_LAP, SO_LUONG,
+    MIN(SO_LUONG) OVER () AS SO_LUONG_MIN
+FROM HOA_DON;
+-- Hàm AVG : Hiển thị thông tin từng hóa đơn và cột số lượng TB
+SELECT  MA_HD, MA_KH, NGAY_LAP, SO_LUONG,
+    AVG(SO_LUONG) OVER () AS SO_LUONG_MIN
+FROM HOA_DON;
+-- Hàm Row_number
+SELECT  MA_HD, MA_KH, NGAY_LAP, SO_LUONG,
+    ROW_NUMBER() OVER (ORDER BY NGAY_LAP DESC) AS SO_TT
+FROM HOA_DON;
+-- Hàm Lag-Lead : Lấy SoLuong dòng liền trên và dòng liền dưới
+SELECT  MA_HD, MA_KH, NGAY_LAP, SO_LUONG,
+    LAG(SO_LUONG,1,0) OVER (ORDER BY NGAY_LAP DESC) AS SO_TT_UP,
+    LEAD(SO_LUONG,1,0) OVER (ORDER BY NGAY_LAP DESC) AS SO_TT_DO
+FROM HOA_DON
+ORDER BY NGAY_LAP DESC;
+--=======================================================================
+-- CÂU 3: TRUY VẤN VỚI THỦ TỤC
+--=======================================================================
+SET SERVEROUTPUT ON;
+--=======================================================================
+CREATE OR REPLACE PROCEDURE IN_KHACHHANG
+IS
+BEGIN
+    FOR R IN (SELECT MA_KH, TEN_KH FROM KHACH_HANG)
+    LOOP
+    DBMS_OUTPUT.PUT_LINE(R.MA_KH || ' ' || R.TEN_KH);
+    END LOOP;
+END;
+-- ============================================
+EXEC IN_KHACHHANG;
+-- ======================================================================
+CREATE OR REPLACE PROCEDURE IN_KHACHHANG_THEO_MA (
+    MA_TIM KHACH_HANG.MA_KH%TYPE
+)
+IS
+BEGIN
+    FOR R IN (SELECT MA_KH, TEN_KH FROM KHACH_HANG WHERE MA_KH=MA_TIM)
+    LOOP
+    DBMS_OUTPUT.PUT_LINE(R.MA_KH || ' ' || R.TEN_KH);
+    END LOOP;
+END;
+-- ============================================
+EXEC IN_KHACHHANG_THEO_MA('KH02');
+-- ======================================================================
+-- CÂU 4: TRIGGER 
+--=======================================================================
+CREATE OR REPLACE TRIGGER TRG_KIEM_TRA_SO_LUONG_HD
+BEFORE INSERT ON HOA_DON
+FOR EACH ROW
+BEGIN
+    IF :NEW.SO_LUONG <= 0 THEN
+        RAISE_APPLICATION_ERROR(-20001, 'Lỗi: Số lượng sản phẩm trong hóa đơn phải lớn hơn 0!');
+    END IF;
+END;
+--======================================================================
+INSERT INTO HOA_DON (MA_HD, MA_KH, MA_SP, SO_LUONG, NGAY_LAP) 
+VALUES ('HD04', 'KH02', 'SP03', -1, TO_DATE('2026-06-03', 'YYYY-MM-DD'));
