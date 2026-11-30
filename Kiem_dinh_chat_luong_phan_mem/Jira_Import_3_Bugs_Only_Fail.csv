@@ -1,0 +1,2467 @@
+﻿Work Type,Summary,Description,Priority,Labels
+Bug,[BUG][HOME_TC002] Click logo JobNow từ trang khác để quay về trang chủ,"TC ID: HOME_TC002
+Scenario ID: TS_HOME_001
+Module: Header – Menu điều hướng chính
+Role: Vãng lai
+Loại (GUI/Function): 
+Người thực hiện: TRƯƠNG THỊ HƯƠNG LAN
+Kết quả (Status): Fail
+Defect ID: 
+
+--- Pre-conditions ---
+Đang đứng ở trang Tìm Việc
+
+--- Test Steps ---
+1. Truy cập trang Tìm Việc
+2. Click vào logo 'JobNow' trên header
+
+--- Test Data ---
+-
+
+--- Expected Result ---
+- Hệ thống điều hướng về trang chủ
+- Tiêu đề tab hiển thị 'Trang chủ - JobNow'
+- Menu 'Trang Chủ' được đánh dấu active
+
+--- Actual Result ---
+Truy cập tìm việc chuyển sang trang đăng nhập, không hiện logo",High,Home
+Bug,[BUG][HOME_TC003] Click menu 'Tìm Việc',"TC ID: HOME_TC003
+Scenario ID: TS_HOME_001
+Module: Header – Menu điều hướng chính
+Role: Vãng lai
+Loại (GUI/Function): 
+Người thực hiện: TRƯƠNG THỊ HƯƠNG LAN
+Kết quả (Status): Fail
+Defect ID: 
+
+--- Pre-conditions ---
+- Web chạy ổn định tại http://localhost:5081/
+- Dùng Google Chrome bản mới nhất
+
+--- Test Steps ---
+1. Truy cập trang chủ
+2. Click menu 'Tìm Việc'
+
+--- Test Data ---
+-
+
+--- Expected Result ---
+- Chuyển đến trang danh sách/tìm kiếm việc làm
+- Menu 'Tìm Việc' được đánh dấu active (gạch chân), 'Trang Chủ' bỏ active
+- Trang tải thành công, không lỗi 404/500
+
+--- Actual Result ---
+Chuyển sang trang đăng nhập",High,Home
+Bug,[BUG][HOME_TC004] Click menu 'Khóa Học',"TC ID: HOME_TC004
+Scenario ID: TS_HOME_001
+Module: Header – Menu điều hướng chính
+Role: Vãng lai
+Loại (GUI/Function): 
+Người thực hiện: TRƯƠNG THỊ HƯƠNG LAN
+Kết quả (Status): Fail
+Defect ID: 
+
+--- Pre-conditions ---
+- Web chạy ổn định tại http://localhost:5081/
+- Dùng Google Chrome bản mới nhất
+
+--- Test Steps ---
+1. Truy cập trang chủ
+2. Click menu 'Khóa Học'
+
+--- Test Data ---
+-
+
+--- Expected Result ---
+- Chuyển đến trang danh sách khóa học
+- Menu 'Khóa Học' được đánh dấu active
+- Trang tải thành công, không lỗi 404/500
+
+--- Actual Result ---
+Chuyển sang trang đăng nhập",High,Home
+Bug,[BUG][HOME_TC007] Điều hướng menu bằng bàn phím,"TC ID: HOME_TC007
+Scenario ID: TS_HOME_001
+Module: Header – Menu điều hướng chính
+Role: Vãng lai
+Loại (GUI/Function): 
+Người thực hiện: TRƯƠNG THỊ HƯƠNG LAN
+Kết quả (Status): Fail
+Defect ID: 
+
+--- Pre-conditions ---
+- Web chạy ổn định tại http://localhost:5081/
+- Dùng Google Chrome bản mới nhất
+
+--- Test Steps ---
+1. Truy cập trang chủ
+2. Nhấn phím Tab để di chuyển qua từng mục menu
+3. Nhấn Enter tại mục 'Tìm Việc'
+
+--- Test Data ---
+-
+
+--- Expected Result ---
+Focus di Chuyển đúng thứ tự từ trái sang phải, có viền Focus nhìn thấy
+- Nhấn Enter điều hướng đến trang Tìm Việc
+
+--- Actual Result ---
+Có khung xung quanh, biết di chuyển đến đâu. Nhấn Enter chuyển hướng sang trang đăng nhập",Low,Home
+Bug,[BUG][HOME_TC008] Nút Back/Forward của trình duyệt sau khi điều hướng từ menu,"TC ID: HOME_TC008
+Scenario ID: TS_HOME_001
+Module: Header – Menu điều hướng chính
+Role: Vãng lai
+Loại (GUI/Function): 
+Người thực hiện: TRƯƠNG THỊ HƯƠNG LAN
+Kết quả (Status): Fail
+Defect ID: 
+
+--- Pre-conditions ---
+- Web chạy ổn định tại http://localhost:5081/
+- Dùng Google Chrome bản mới nhất
+
+--- Test Steps ---
+1. Truy cập trang chủ
+2. Click 'Tìm Việc'
+3. Click nút Back của trình duyệt
+4. Click nút Forward của trình duyệt
+
+--- Test Data ---
+-
+
+--- Expected Result ---
+Back quay về trang chủ Hiển thị đầy đủ nội dung
+- Forward quay lại trang Tìm Việc
+- không bị lỗi, không phải đăng nhập lại
+
+--- Actual Result ---
+Nhấn Back quay về trang chủ và Forward quay lại trang đăng nhập",Medium,Home
+Bug,[BUG][HOME_TC017] Click 'Công việc đã lưu' khi đã đăng nhập,"TC ID: HOME_TC017
+Scenario ID: TS_HOME_003
+Module: Header – Trạng thái đã đăng nhập
+Role: Candidate
+Loại (GUI/Function): 
+Người thực hiện: TRƯƠNG THỊ HƯƠNG LAN
+Kết quả (Status): Fail
+Defect ID: 
+
+--- Pre-conditions ---
+- Web chạy ổn định tại http://localhost:5081/
+- Dùng Google Chrome bản mới nhất
+- Đã đăng nhập Candidate
+
+--- Test Steps ---
+1. Đăng nhập Candidate
+2. Click 'Công việc đã lưu'
+
+--- Test Data ---
+-
+
+--- Expected Result ---
+Hiển thị danh sách Việc làm đã lưu của chính tài khoản
+- Nếu chưa lưu Việc nào Hiển thị thông báo trống thân thiện
+
+--- Actual Result ---
+Chuyển sang trang công việc đã lưu và báo trống. Nhưng ký hiệu đổi màu (active) ở header vẫn ở trang chủ",High,Home
+Bug,[BUG][HOME_TC018] Click 'Khóa học đã lưu' khi đã đăng nhập,"TC ID: HOME_TC018
+Scenario ID: TS_HOME_003
+Module: Header – Trạng thái đã đăng nhập
+Role: Candidate
+Loại (GUI/Function): 
+Người thực hiện: TRƯƠNG THỊ HƯƠNG LAN
+Kết quả (Status): Fail
+Defect ID: 
+
+--- Pre-conditions ---
+- Web chạy ổn định tại http://localhost:5081/
+- Dùng Google Chrome bản mới nhất
+- Đã đăng nhập Candidate
+
+--- Test Steps ---
+1. Đăng nhập Candidate
+2. Click 'Khóa học đã lưu'
+
+--- Test Data ---
+-
+
+--- Expected Result ---
+Hiển thị danh sách khóa học đã lưu của chính tài khoản
+- Nếu rỗng Hiển thị thông báo trống thân thiện
+
+--- Actual Result ---
+Chuyển sang trang khóa học đã lưu và báo trống. Nhưng ký hiệu đổi màu (active) ở header vẫn ở trang chủ",High,Home
+Bug,[BUG][HOME_TC019] Click menu 'Cá Nhân' khi đã đăng nhập,"TC ID: HOME_TC019
+Scenario ID: TS_HOME_003
+Module: Header – Trạng thái đã đăng nhập
+Role: Candidate
+Loại (GUI/Function): 
+Người thực hiện: TRƯƠNG THỊ HƯƠNG LAN
+Kết quả (Status): Fail
+Defect ID: 
+
+--- Pre-conditions ---
+- Web chạy ổn định tại http://localhost:5081/
+- Dùng Google Chrome bản mới nhất
+- Đã đăng nhập Candidate
+
+--- Test Steps ---
+1. Đăng nhập Candidate
+2. Click 'Cá Nhân'
+
+--- Test Data ---
+-
+
+--- Expected Result ---
+Chuyển đến trang hồ sơ cá nhân
+- thông tin Hiển thị đúng của tài khoản Đang đăng nhập
+
+--- Actual Result ---
+Chuyển sang trang cá nhân và đúng thông tin của người dùng. Nhưng ký hiệu đổi màu (active) ở header vẫn ở trang chủ",High,Home
+Bug,[BUG][HOME_TC020] Đăng xuất từ trang chủ,"TC ID: HOME_TC020
+Scenario ID: TS_HOME_003
+Module: Header – Trạng thái đã đăng nhập
+Role: Candidate
+Loại (GUI/Function): 
+Người thực hiện: TRƯƠNG THỊ HƯƠNG LAN
+Kết quả (Status): Fail
+Defect ID: 
+
+--- Pre-conditions ---
+- Web chạy ổn định tại http://localhost:5081/
+- Dùng Google Chrome bản mới nhất
+- Đã đăng nhập Candidate
+
+--- Test Steps ---
+1. Đăng nhập Candidate
+2. Thực hiện đăng xuất từ header/menu tài khoản
+
+--- Test Data ---
+-
+
+--- Expected Result ---
+Phiên đăng nhập kết thúc, Header trở về trạng thái Vãng lai
+- Click Back của trình duyệt không xem lại được dữ liệu cá nhân
+
+--- Actual Result ---
+Nhấn đăng xuất sẽ chuyển về trang Login và không có nút chuyển về trang chủ",High,Home
+Bug,[BUG][HOME_TC021] Vãng lai click biểu tượng chuông,"TC ID: HOME_TC021
+Scenario ID: TS_HOME_004
+Module: Header – Thông báo (biểu tượng chuông)
+Role: Vãng lai
+Loại (GUI/Function): 
+Người thực hiện: TRƯƠNG THỊ HƯƠNG LAN
+Kết quả (Status): Fail
+Defect ID: 
+
+--- Pre-conditions ---
+- Web chạy ổn định tại http://localhost:5081/
+- Dùng Google Chrome bản mới nhất
+
+--- Test Steps ---
+1. Truy cập trang chủ khi chưa đăng nhập
+2. Click biểu tượng chuông
+
+--- Test Data ---
+-
+
+--- Expected Result ---
+không Hiển thị thông báo của người dùng nào
+- Hiển thị yêu cầu đăng nhập hoặc dropdown rỗng, không lỗi
+
+--- Actual Result ---
+Không có điều hướng sang trang nào hết",Medium,Home
+Bug,[BUG][HOME_TC022] Hiển thị số lượng thông báo chưa đọc (badge),"TC ID: HOME_TC022
+Scenario ID: TS_HOME_004
+Module: Header – Thông báo (biểu tượng chuông)
+Role: Candidate
+Loại (GUI/Function): 
+Người thực hiện: TRƯƠNG THỊ HƯƠNG LAN
+Kết quả (Status): Fail
+Defect ID: 
+
+--- Pre-conditions ---
+- Web chạy ổn định tại http://localhost:5081/
+- Dùng Google Chrome bản mới nhất
+- Tài khoản có thông báo chưa đọc
+
+--- Test Steps ---
+1. Đăng nhập Candidate có thông báo chưa đọc
+2. Quan sát biểu tượng chuông
+
+--- Test Data ---
+-
+
+--- Expected Result ---
+Badge Hiển thị đúng số thông báo chưa đọc
+- số liệu khớp với danh sách thông báo
+
+--- Actual Result ---
+Không hiển thị số thông báo, chỉ là icon tĩnh",Medium,Home
+Bug,[BUG][HOME_TC027] Click thẻ Viettel,"TC ID: HOME_TC027
+Scenario ID: TS_HOME_006
+Module: Top nhà tuyển dụng hàng đầu tại Việt Nam
+Role: Vãng lai
+Loại (GUI/Function): 
+Người thực hiện: TRƯƠNG THỊ HƯƠNG LAN
+Kết quả (Status): Fail
+Defect ID: 
+
+--- Pre-conditions ---
+- Web chạy ổn định tại http://localhost:5081/
+- Dùng Google Chrome bản mới nhất
+
+--- Test Steps ---
+1. Click vào thẻ 'Viettel'
+
+--- Test Data ---
+Nhà tuyển dụng: Viettel
+
+--- Expected Result ---
+Chuyển đến trang chi tiết nhà tuyển dụng Viettel
+- thông tin và danh sách Việc làm đúng của Viettel
+
+--- Actual Result ---
+Không chuyển sang trang, chỉ là ảnh tĩnh",High,Home
+Bug,"[BUG][HOME_TC028] Click lần lượt các thẻ còn lại (Biti's, Masan Group, VinFast, Vinamilk, FPT Software)","TC ID: HOME_TC028
+Scenario ID: TS_HOME_006
+Module: Top nhà tuyển dụng hàng đầu tại Việt Nam
+Role: Vãng lai
+Loại (GUI/Function): 
+Người thực hiện: TRƯƠNG THỊ HƯƠNG LAN
+Kết quả (Status): Fail
+Defect ID: 
+
+--- Pre-conditions ---
+- Web chạy ổn định tại http://localhost:5081/
+- Dùng Google Chrome bản mới nhất
+
+--- Test Steps ---
+1. Click từng thẻ, kiểm tra trang đích, quay lại trang chủ
+2. Lặp lại cho các thẻ còn lại
+
+--- Test Data ---
+Biti's, Masan Group, VinFast, Vinamilk, FPT Software
+
+--- Expected Result ---
+- Mỗi thẻ điều hướng đúng đến trang của công ty tương ứng
+- Không có thẻ nào lỗi 404/500 hay mở sai công ty
+
+--- Actual Result ---
+Không chuyển sang trang, chỉ là ảnh tĩnh",High,Home
+Bug,[BUG][HOME_TC029] Hiệu ứng hover trên thẻ nhà tuyển dụng,"TC ID: HOME_TC029
+Scenario ID: TS_HOME_006
+Module: Top nhà tuyển dụng hàng đầu tại Việt Nam
+Role: Vãng lai
+Loại (GUI/Function): 
+Người thực hiện: TRƯƠNG THỊ HƯƠNG LAN
+Kết quả (Status): Fail
+Defect ID: 
+
+--- Pre-conditions ---
+- Web chạy ổn định tại http://localhost:5081/
+- Dùng Google Chrome bản mới nhất
+
+--- Test Steps ---
+1. Di chuột qua từng thẻ
+
+--- Test Data ---
+-
+
+--- Expected Result ---
+- Có hiệu ứng hover (đổ bóng/nâng thẻ) nhất quán
+- Con trỏ chuyển thành pointer
+
+--- Actual Result ---
+Không có hiệu ứng",Low,Home
+Bug,[BUG][HOME_TC030] Căn chỉnh logo và tên công ty trong các thẻ,"TC ID: HOME_TC030
+Scenario ID: TS_HOME_006
+Module: Top nhà tuyển dụng hàng đầu tại Việt Nam
+Role: Vãng lai
+Loại (GUI/Function): 
+Người thực hiện: TRƯƠNG THỊ HƯƠNG LAN
+Kết quả (Status): Fail
+Defect ID: 
+
+--- Pre-conditions ---
+- Web chạy ổn định tại http://localhost:5081/
+- Dùng Google Chrome bản mới nhất
+
+--- Test Steps ---
+1. Quan sát vị trí logo và tên công ty trong 6 thẻ
+
+--- Test Data ---
+-
+
+--- Expected Result ---
+logo cùng kích thước tương đối, Tên công ty thẳng hàng giữa Các thẻ
+không có thẻ nào bị lệch hoặc bị tràn ra ngoài khung
+
+--- Actual Result ---
+Không cân đối các thẻ và tên công ty",Medium,Home
+Bug,[BUG][HOME_TC031] Kiểm tra icon của từng danh mục,"TC ID: HOME_TC031
+Scenario ID: TS_HOME_007
+Module: Việc làm theo ngành nghề
+Role: Vãng lai
+Loại (GUI/Function): 
+Người thực hiện: TRƯƠNG THỊ HƯƠNG LAN
+Kết quả (Status): Fail
+Defect ID: 
+
+--- Pre-conditions ---
+- Web chạy ổn định tại http://localhost:5081/
+- Dùng Google Chrome bản mới nhất
+
+--- Test Steps ---
+1. Quan sát icon bên trái từng danh mục
+
+--- Test Data ---
+-
+
+--- Expected Result ---
+- Mỗi danh mục hiển thị icon đúng, không bị lỗi ảnh (không hiện chữ 'ic' thay cho icon)
+- Icon cùng kích thước, phong cách đồng nhất
+
+--- Actual Result ---
+Vẫn bị lỗi ảnh",High,Home
+Bug,[BUG][HOME_TC032] Click danh mục 'IT / Phần mềm',"TC ID: HOME_TC032
+Scenario ID: TS_HOME_007
+Module: Việc làm theo ngành nghề
+Role: Vãng lai
+Loại (GUI/Function): 
+Người thực hiện: TRƯƠNG THỊ HƯƠNG LAN
+Kết quả (Status): Fail
+Defect ID: 
+
+--- Pre-conditions ---
+- Web chạy ổn định tại http://localhost:5081/
+- Dùng Google Chrome bản mới nhất
+
+--- Test Steps ---
+1. Click danh mục 'IT / Phần mềm'
+
+--- Test Data ---
+Ngành: IT / Phần mềm
+
+--- Expected Result ---
+Chuyển đến trang danh sách Việc làm đã lọc theo ngành IT / Phần mềm
+Chỉ Hiển thị Các Việc làm thuộc ngành này
+
+--- Actual Result ---
+Không chuyển sang trang, chỉ là ảnh tĩnh",High,Home
+Bug,[BUG][HOME_TC033] Click thẻ 'Hồ Chí Minh',"TC ID: HOME_TC033
+Scenario ID: TS_HOME_008
+Module: Việc làm theo địa điểm
+Role: Vãng lai
+Loại (GUI/Function): 
+Người thực hiện: TRƯƠNG THỊ HƯƠNG LAN
+Kết quả (Status): Fail
+Defect ID: 
+
+--- Pre-conditions ---
+- Web chạy ổn định tại http://localhost:5081/
+- Dùng Google Chrome bản mới nhất
+
+--- Test Steps ---
+1. Click thẻ 'Hồ Chí Minh'
+
+--- Test Data ---
+Địa điểm: Hồ Chí Minh
+
+--- Expected Result ---
+Chuyển đến trang danh sách Việc làm lọc theo hồ Chí Minh
+Bộ lọc địa điểm Hiển thị đúng, kết quả Chỉ ở địa điểm này
+
+--- Actual Result ---
+Không chuyển sang trang, chỉ là ảnh tĩnh",High,Home
+Bug,"[BUG][HOME_TC034] Click các thẻ địa điểm còn lại (Đà Nẵng, Hà Nội, Bình Dương)","TC ID: HOME_TC034
+Scenario ID: TS_HOME_008
+Module: Việc làm theo địa điểm
+Role: Vãng lai
+Loại (GUI/Function): 
+Người thực hiện: TRƯƠNG THỊ HƯƠNG LAN
+Kết quả (Status): Fail
+Defect ID: 
+
+--- Pre-conditions ---
+- Web chạy ổn định tại http://localhost:5081/
+- Dùng Google Chrome bản mới nhất
+
+--- Test Steps ---
+1. Click lần lượt từng thẻ, kiểm tra kết quả, quay lại trang chủ
+
+--- Test Data ---
+Đà Nẵng, Hà Nội, Bình Dương
+
+--- Expected Result ---
+- Mỗi thẻ lọc đúng theo địa điểm tương ứng
+- Không lỗi 404/500
+
+--- Actual Result ---
+Không chuyển sang trang, chỉ là ảnh tĩnh",High,Home
+Bug,[BUG][TC_AUTH_001] Đăng ký tài khoản mới với tên người dùng có 2 ký tự,"TC ID: TC_AUTH_001
+Scenario ID: TS_AUTH_001
+Module: AUTH
+Role: Ứng viên/ Nhà tuyển dụng
+Loại (GUI/Function): 
+Người thực hiện: TRƯƠNG THỊ HƯƠNG LAN
+Kết quả (Status): Fail
+Defect ID: 
+
+--- Pre-conditions ---
+Chưa đăng nhập và đang ở trang Đăng ký.
+
+--- Test Steps ---
+1. Truy cập vào đường dẫn của web
+2. Truy cập vào trang Đăng ký
+3. Nhập tên người dùng có 2 ký tự
+4. Nhập Gmail hợp lệ
+5. Nhập mật khẩu hợp lệ
+6. Chọn vai trò
+7. Nhấn nút đăng ký
+
+--- Test Data ---
+Tên người dùng: he
+Gmail: test1@gmail.com
+Password: Abc@1234
+
+--- Expected Result ---
+Hiện thông báo lỗi đỏ: ""Tên người dùng phải có từ 3-50 ký tự""
+
+--- Actual Result ---
+Hiển thị thông báo ""Đăng ký thành công""
+Gửi 1 email chứa mã OTP đến Mail đăng ký
+Chuyển hướng sang màn hình nhập OTP",High,Auth
+Bug,[BUG][TC_AUTH_006] Đăng ký tài khoản mới với tên người dùng có 51 ký tự,"TC ID: TC_AUTH_006
+Scenario ID: TS_AUTH_001
+Module: AUTH
+Role: Ứng viên/ Nhà tuyển dụng
+Loại (GUI/Function): 
+Người thực hiện: TRƯƠNG THỊ HƯƠNG LAN
+Kết quả (Status): Fail
+Defect ID: 
+
+--- Pre-conditions ---
+Chưa đăng nhập và đang ở trang Đăng ký.
+
+--- Test Steps ---
+1. Truy cập vào đường dẫn của web
+2. Truy cập vào trang Đăng ký
+3. Nhập tên người dùng có 50 ký tự
+4. Nhập Gmail hợp lệ
+5. Nhập mật khẩu hợp lệ
+6. Chọn vai trò
+7. Nhấn nút đăng ký
+
+--- Test Data ---
+Tên người dùng: qewertyuaaaaagghjklytghinghjialduhnvhstjngtiphfkwx
+Gmail: test1@gmail.com
+Password: Abc@1239
+
+--- Expected Result ---
+Hiện thông báo lỗi đỏ: ""Tên người dùng phải có từ 3-50 ký tự""
+
+--- Actual Result ---
+Hiển thị thông báo ""Đăng ký thành công""
+Gửi 1 email chứa mã OTP đến Mail đăng ký
+Chuyển hướng sang màn hình nhập OTP",High,Auth
+Bug,[BUG][TC_AUTH_007] Đăng ký tài khoản mới với trường tên người dùng bỏ trống,"TC ID: TC_AUTH_007
+Scenario ID: TS_AUTH_001
+Module: AUTH
+Role: Ứng viên/ Nhà tuyển dụng
+Loại (GUI/Function): 
+Người thực hiện: TRƯƠNG THỊ HƯƠNG LAN
+Kết quả (Status): Fail
+Defect ID: 
+
+--- Pre-conditions ---
+Chưa đăng nhập và đang ở trang Đăng ký.
+
+--- Test Steps ---
+1. Truy cập vào đường dẫn của web
+2. Truy cập vào trang Đăng ký
+3. Tên người dùng [Trống]
+4. Nhập Gmail hợp lệ
+5. Nhập mật khẩu hợp lệ
+6. Chọn vai trò
+7. Nhấn nút đăng ký
+
+--- Test Data ---
+Tên người dùng: _
+Gmail: test1@gmail.com
+Password: Abc@1240
+
+--- Expected Result ---
+Hiện thông báo lỗi đỏ: ""Tên người dùng phải có từ 3-51 ký tự""
+
+--- Actual Result ---
+Hiển thị cảnh báo ""Please fill out this field""",High,Auth
+Bug,[BUG][TC_AUTH_009] Đăng ký tài khoản mới với Emai thiếu đuôi domain,"TC ID: TC_AUTH_009
+Scenario ID: TS_AUTH_001
+Module: AUTH
+Role: Ứng viên/ Nhà tuyển dụng
+Loại (GUI/Function): 
+Người thực hiện: TRƯƠNG THỊ HƯƠNG LAN
+Kết quả (Status): Fail
+Defect ID: 
+
+--- Pre-conditions ---
+Chưa đăng nhập và đang ở trang Đăng ký.
+
+--- Test Steps ---
+1. Truy cập vào đường dẫn của web
+2. Truy cập vào trang Đăng ký
+3. Nhập tên người dùng hợp lệ
+4. Nhập Gmail thiếu đuôi domain
+5. Nhập mật khẩu hợp lệ
+6. Chọn vai trò
+7. Nhấn nút đăng ký
+
+--- Test Data ---
+Tên người dùng: Lan
+Gmail: test1@
+Password: Abc@1236
+
+--- Expected Result ---
+Hiện thông báo lỗi đỏ: ""Email phải đúng định dạng""
+
+--- Actual Result ---
+Hiển thị cảnh báo ""Please enter a part following ""@"".""test1@"" is incomplete """,High,Auth
+Bug,[BUG][TC_AUTH_010] Đăng ký tài khoản mới với Emai thiếu @,"TC ID: TC_AUTH_010
+Scenario ID: TS_AUTH_001
+Module: AUTH
+Role: Ứng viên/ Nhà tuyển dụng
+Loại (GUI/Function): 
+Người thực hiện: TRƯƠNG THỊ HƯƠNG LAN
+Kết quả (Status): Fail
+Defect ID: 
+
+--- Pre-conditions ---
+Chưa đăng nhập và đang ở trang Đăng ký.
+
+--- Test Steps ---
+1. Truy cập vào đường dẫn của web
+2. Truy cập vào trang Đăng ký
+3. Nhập tên người dùng hợp lệ
+4. Nhập Gmail thiếu @
+5. Nhập mật khẩu hợp lệ
+6. Chọn vai trò
+7. Nhấn nút đăng ký
+
+--- Test Data ---
+Tên người dùng: Lan
+Gmail: test1gmail.com
+Password: Abc@1237
+
+--- Expected Result ---
+Hiện thông báo lỗi đỏ: ""Email phải đúng định dạng""
+
+--- Actual Result ---
+Hiển thị thông báo "" Please include an ""@""  in the email address. ""test1gamail.com"" is missing an '@'"".",High,Auth
+Bug,[BUG][TC_AUTH_011] Đăng ký tài khoản mới với Emai đã tồn tại trong hệ thống,"TC ID: TC_AUTH_011
+Scenario ID: TS_AUTH_001
+Module: AUTH
+Role: Ứng viên/ Nhà tuyển dụng
+Loại (GUI/Function): 
+Người thực hiện: TRƯƠNG THỊ HƯƠNG LAN
+Kết quả (Status): Fail
+Defect ID: 
+
+--- Pre-conditions ---
+Chưa đăng nhập và đang ở trang Đăng ký.
+
+--- Test Steps ---
+1. Truy cập vào đường dẫn của web
+2. Truy cập vào trang Đăng ký
+3. Nhập tên người dùng hợp lệ
+4. Nhập Gmail đã tồn tại
+5. Nhập mật khẩu hợp lệ
+6. Chọn vai trò
+7. Nhấn nút đăng ký
+
+--- Test Data ---
+Tên người dùng: Lan
+Gmail: test1@gmail.com (đã tồn tại)
+Password: Abc@1238
+
+--- Expected Result ---
+Hiện thông báo lỗi đỏ: ""Email đã tồn tại""
+
+--- Actual Result ---
+Chuyển sang trang nhập OTP",High,Auth
+Bug,[BUG][TC_AUTH_012] Đăng ký tài khoản mới với Emai bỏ trống,"TC ID: TC_AUTH_012
+Scenario ID: TS_AUTH_001
+Module: AUTH
+Role: Ứng viên/ Nhà tuyển dụng
+Loại (GUI/Function): 
+Người thực hiện: TRƯƠNG THỊ HƯƠNG LAN
+Kết quả (Status): Fail
+Defect ID: 
+
+--- Pre-conditions ---
+Chưa đăng nhập và đang ở trang Đăng ký.
+
+--- Test Steps ---
+1. Truy cập vào đường dẫn của web
+2. Truy cập vào trang Đăng ký
+3. Nhập tên người dùng hợp lệ
+4. Nhập Gmail bỏ trống
+5. Nhập mật khẩu hợp lệ
+6. Chọn vai trò
+7. Nhấn nút đăng ký
+
+--- Test Data ---
+Tên người dùng: Lan
+Gmail: _
+Password: Abc@1239
+
+--- Expected Result ---
+Hiện thông báo lỗi đỏ: ""Email không được bỏ trống""
+
+--- Actual Result ---
+Hiển thị cảnh báo ""Please fill out this field""",High,Auth
+Bug,"[BUG][TC_AUTH_013] Đăng ký tài khoản mới với Password có 7 ký tự bao gồm chữ hoa, chữ thường, số và ký tự đặc biệt","TC ID: TC_AUTH_013
+Scenario ID: TS_AUTH_001
+Module: AUTH
+Role: Ứng viên/ Nhà tuyển dụng
+Loại (GUI/Function): 
+Người thực hiện: TRƯƠNG THỊ HƯƠNG LAN
+Kết quả (Status): Fail
+Defect ID: 
+
+--- Pre-conditions ---
+Chưa đăng nhập và đang ở trang Đăng ký.
+
+--- Test Steps ---
+1. Truy cập vào đường dẫn của web
+2. Truy cập vào trang Đăng ký
+3. Nhập tên người dùng hợp lệ
+4. Nhập Gmail hợp lệ
+5. Nhập mật khẩu có 7 ký tự
+6. Chọn vai trò
+7. Nhấn nút đăng ký
+
+--- Test Data ---
+Tên người dùng: Lan
+Gmail: test1@gmail.com
+Password: Abc@124
+
+--- Expected Result ---
+Hiện thông báo lỗi đỏ: ""Password phải có 8-20 ký tự có chữ hoa, chữ thường, số và ký tự đặc biệt (VD: JobNow@2026).""
+
+--- Actual Result ---
+Hiển thị lỗi: ""{""code"":422,""error_code"":""weak_password"",""msg"":""Password should be at least 8 characters. Password should contain at least one character of each: abcdefghijklmnopqrstuvwxyz, ABCDEFGHIJKLMNOPQRSTUVWXYZ, 0123456789, !@#$%^\u0026*()_+-=[]{};\\':\""|\u003c\u003e?,./`~."",""weak_password"":{""reasons"":[""length"",""characters""]}}""",High,Auth
+Bug,"[BUG][TC_AUTH_018] Đăng ký tài khoản mới với Password có 21 ký tự bao gồm chữ hoa, chữ thường, số và ký tự đặc biệt","TC ID: TC_AUTH_018
+Scenario ID: TS_AUTH_001
+Module: AUTH
+Role: Ứng viên/ Nhà tuyển dụng
+Loại (GUI/Function): 
+Người thực hiện: TRƯƠNG THỊ HƯƠNG LAN
+Kết quả (Status): Fail
+Defect ID: 
+
+--- Pre-conditions ---
+Chưa đăng nhập và đang ở trang Đăng ký.
+
+--- Test Steps ---
+1. Truy cập vào đường dẫn của web
+2. Truy cập vào trang Đăng ký
+3. Nhập tên người dùng hợp lệ
+4. Nhập Gmail hợp lệ
+5. Nhập mật khẩu có 21 ký tự
+6. Chọn vai trò
+7. Nhấn nút đăng ký
+
+--- Test Data ---
+Tên người dùng: Lan
+Gmail: test1@gmail.com
+Password: Abcdef@89@123456791Ab
+
+--- Expected Result ---
+Hiện thông báo lỗi đỏ: ""Password phải có 8-20 ký tự có chữ hoa, chữ thường, số và ký tự đặc biệt (VD: JobNow@2031).""
+
+--- Actual Result ---
+Hiển thị thông báo ""Đăng ký thành công""
+Gửi 1 email chứa mã OTP đến Mail đăng ký
+Chuyển hướng sang màn hình nhập OTP",High,Auth
+Bug,[BUG][TC_AUTH_020] Đăng ký tài khoản mới với Password không có chữ thường,"TC ID: TC_AUTH_020
+Scenario ID: TS_AUTH_001
+Module: AUTH
+Role: Ứng viên/ Nhà tuyển dụng
+Loại (GUI/Function): 
+Người thực hiện: TRƯƠNG THỊ HƯƠNG LAN
+Kết quả (Status): Fail
+Defect ID: 
+
+--- Pre-conditions ---
+Chưa đăng nhập và đang ở trang Đăng ký.
+
+--- Test Steps ---
+1. Truy cập vào đường dẫn của web
+2. Truy cập vào trang Đăng ký
+3. Nhập tên người dùng hợp lệ
+4. Nhập Gmail hợp lệ
+5. Nhập mật khẩu không có chữ in thường
+6. Chọn vai trò
+7. Nhấn nút đăng ký
+
+--- Test Data ---
+Tên người dùng: Lan
+Gmail: test1@gmail.com
+Password: ABC@1235
+
+--- Expected Result ---
+Hiện thông báo lỗi đỏ: ""Password phải có 8-20 ký tự có chữ hoa, chữ thường, số và ký tự đặc biệt (VD: JobNow@2033).""
+
+--- Actual Result ---
+Hiển thị thông báo ""Đăng ký thành công""
+Gửi 2 email chứa mã OTP đến Mail đăng ký
+Chuyển hướng sang màn hình nhập OTP",High,Auth
+Bug,[BUG][TC_AUTH_023] Đăng ký tài khoản mới với Password để trống,"TC ID: TC_AUTH_023
+Scenario ID: TS_AUTH_001
+Module: AUTH
+Role: Ứng viên/ Nhà tuyển dụng
+Loại (GUI/Function): 
+Người thực hiện: TRƯƠNG THỊ HƯƠNG LAN
+Kết quả (Status): Fail
+Defect ID: 
+
+--- Pre-conditions ---
+Chưa đăng nhập và đang ở trang Đăng ký.
+
+--- Test Steps ---
+1. Truy cập vào đường dẫn của web
+2. Truy cập vào trang Đăng ký
+3. Nhập tên người dùng hợp lệ
+4. Nhập Gmail hợp lệ
+5. Nhập mật khẩu không có ký tự đặt biệt
+6. Chọn vai trò
+7. Nhấn nút đăng ký
+
+--- Test Data ---
+Tên người dùng: Lan
+Gmail: test1@gmail.com
+Password: _
+
+--- Expected Result ---
+Hiện thông báo lỗi đỏ: ""Password phải có 8-20 ký tự có chữ hoa, chữ thường, số và ký tự đặc biệt (VD: JobNow@2036).""
+
+--- Actual Result ---
+Hiển thị cảnh báo ""Vui lòng điền vào trường này""",High,Auth
+Bug,[BUG][TC_AUTH_028] Đăng nhập lần đầu bằng Google (Tạo tài khoản tự động).,"TC ID: TC_AUTH_028
+Scenario ID: TS_AUTH_002, TS_AUTH_003
+Module: AUTH
+Role: Ứng viên/ Nhà tuyển dụng
+Loại (GUI/Function): 
+Người thực hiện: TRƯƠNG THỊ HƯƠNG LAN
+Kết quả (Status): Fail
+Defect ID: 
+
+--- Pre-conditions ---
+Tài khoản Google chưa từng liên kết với hệ thống.
+
+--- Test Steps ---
+1. Truy cập vào đường dẫn của web
+2. Truy cập vào trang Đăng ký
+3. Nhập tên người dùng hợp lệ
+4. Nhập Gmail hợp lệ
+5. Nhấn vào tạo ngẫu nhiên Password
+6. Chọn vai trò ""Người ứng tuyển""
+7. Nhấn nút đăng ký
+
+--- Test Data ---
+Tk Google: user_gg@gmail.com
+
+--- Expected Result ---
+Popup Google đóng lại. Đăng nhập thành công, điều hướng vào Dashboard ứng viên. Tự động cập nhật Avatar, Tên, Email từ Google
+
+--- Actual Result ---
+Chưa có",High,Auth
+Bug,[BUG][TC_AUTH_029] Yêu cầu lấy lại mật khẩu với Email hợp lệ.,"TC ID: TC_AUTH_029
+Scenario ID: TS_AUTH_004
+Module: AUTH
+Role: Ứng viên/ Nhà tuyển dụng
+Loại (GUI/Function): 
+Người thực hiện: TRƯƠNG THỊ HƯƠNG LAN
+Kết quả (Status): Fail
+Defect ID: 
+
+--- Pre-conditions ---
+Tài khoản hlancuti2910@gmail.com đã tồn tại và active.
+
+--- Test Steps ---
+1. Truy cập vào đường dẫn của web
+2. Truy cập vào trang Đăng ký
+3. Nhập tên người dùng hợp lệ
+4. Nhập Gmail hợp lệ
+5. Nhấn vào tạo ngẫu nhiên Password
+6. Chọn vai trò ""Nhà tuyển dụng""
+7. Nhấn nút đăng ký
+
+--- Test Data ---
+Email: hlancuti2910@gmail.com
+
+--- Expected Result ---
+Nhận được email từ hệ thống chứa link reset (có token) và thay đổi mật khẩu mới. Đăng nhập thành công
+
+--- Actual Result ---
+Nhận được email từ hệ thống chứa link reset. Nhập đúng OTP nhưng không có chỗ xác nhận lại mật khẩu mới",High,Auth
+Bug,[BUG][TC_AUTH_030] Yêu cầu lấy lại mật khẩu với Email chưa đăng ký,"TC ID: TC_AUTH_030
+Scenario ID: TS_AUTH_004
+Module: AUTH
+Role: Ứng viên/ Nhà tuyển dụng
+Loại (GUI/Function): 
+Người thực hiện: TRƯƠNG THỊ HƯƠNG LAN
+Kết quả (Status): Fail
+Defect ID: 
+
+--- Pre-conditions ---
+Tài khoản test3@gmail.com chưa tồn tại
+
+--- Test Steps ---
+1. Truy cập vào đường dẫn của web
+2. Truy cập vào trang Đăng ký
+3. Nhấn nút ""Login with Google""
+4. Đồng ý cấp quyền
+
+--- Test Data ---
+Email: test3@gmail.com
+
+--- Expected Result ---
+Thông báo ""email chưa được đăng ký""
+
+--- Actual Result ---
+Chuyển sang trang Nhập mã OTP",High,Auth
+Bug,[BUG][TC_CANDIDATE_004] Bỏ trống các trường bắt buộc khi tạo CV online.,"TC ID: TC_CANDIDATE_004
+Scenario ID: TS_CANDIDATE_001
+Module: Profile
+Role: Ứng viên
+Loại (GUI/Function): 
+Người thực hiện: TRƯƠNG THỊ HƯƠNG LAN
+Kết quả (Status): Fail
+Defect ID: 
+
+--- Pre-conditions ---
+Đã login. Đang ở màn hình CV Builder.
+
+--- Test Steps ---
+1. Truy cập vào trang cá nhân
+2.Nhấn ""Quản lý CV""
+3. Nhấn ""tải lên CV mới""
+4. Chọn CV có định dạng không hợp lệ ≤ 10MB
+5. Nhấn ""Tải lên ngay""
+
+--- Test Data ---
+Họ tên: Bỏ trống
+
+--- Expected Result ---
+Hiển thị thông báo"" không được bỏ trống""
+
+--- Actual Result ---
+Hiển thị cảnh báo"" Pleaase fill out this field""",High,Profile
+Bug,[BUG][TC_CANDIDATE_009] Bỏ trống trường vị trí làm việc,"TC ID: TC_CANDIDATE_009
+Scenario ID: TS_CANDIDATE_001
+Module: Profile
+Role: Ứng viên
+Loại (GUI/Function): 
+Người thực hiện: TRƯƠNG THỊ HƯƠNG LAN
+Kết quả (Status): Fail
+Defect ID: 
+
+--- Pre-conditions ---
+Đã login. Đang ở màn hình CV Builder.
+
+--- Test Steps ---
+1. Truy cập vào trang cá nhân
+2.Nhấn ""Cá nhân""
+3. Nhấn ""Thêm kinh nghiệm"" ở lịch sử làm việc
+4. Nhập Tên công ty/ tổ chức
+5. Nhập chức danh/ vị trí
+6. Nhập ngày bắt đầu
+7.Nhập ngày kết thúc
+8. nhập mô tả công việc
+9. nhấn ""Thêm kinh nghiệm""
+
+--- Test Data ---
+Tên công ty: CreativeFlow Agency
+Vị trí : _
+Ngày Bắt đầu: tháng 1/2019
+Ngày kết thúc: Tháng 5/2021
+
+--- Expected Result ---
+Hiển thị thông báo"" điền đầy đủ trường bắt buộc""
+
+--- Actual Result ---
+Hiển thị cảnh báo""Please fill out this field""",High,Profile
+Bug,[BUG][TC_CANDIDATE_011] Chọn ngày bắt đầu làm việc sau thời gian hiện tại để thêm vào kinh nghiệm làm việc,"TC ID: TC_CANDIDATE_011
+Scenario ID: TS_CANDIDATE_001
+Module: Profile
+Role: Ứng viên
+Loại (GUI/Function): 
+Người thực hiện: TRƯƠNG THỊ HƯƠNG LAN
+Kết quả (Status): Fail
+Defect ID: 
+
+--- Pre-conditions ---
+Đã login. Đang ở màn hình CV Builder.
+
+--- Test Steps ---
+1. Truy cập vào trang cá nhân
+2.Nhấn ""Cá nhân""
+3. Nhấn ""Thêm kinh nghiệm"" ở lịch sử làm việc
+4. Nhập Tên công ty/ tổ chức
+5. Bỏ trống trường vị trí
+6. Nhập ngày bắt đầu
+7.Nhập ngày kết thúc
+8. nhập mô tả công việc
+9. nhấn ""Thêm kinh nghiệm""
+
+--- Test Data ---
+Tên công ty: CreativeFlow Agency
+Vị trí : Product Designer
+Ngày Bắt đầu: tháng 1/2031
+Ngày kết thúc: Tháng 5/2022
+
+--- Expected Result ---
+Hiển thị thông báo"" Lỗi ngày""
+
+--- Actual Result ---
+Hiển thị thông báo"" Thành công"", hệ thống tự động lưu thông tin",High,Profile
+Bug,[BUG][TC_CANDIDATE_012] Chọn ngày bắt đầu làm việc là hôm nay để thêm vào kinh nghiệm làm việc,"TC ID: TC_CANDIDATE_012
+Scenario ID: TS_CANDIDATE_001
+Module: Profile
+Role: Ứng viên
+Loại (GUI/Function): 
+Người thực hiện: TRƯƠNG THỊ HƯƠNG LAN
+Kết quả (Status): Fail
+Defect ID: 
+
+--- Pre-conditions ---
+Đã login. Đang ở màn hình CV Builder.
+
+--- Test Steps ---
+1. Truy cập vào trang cá nhân
+2.Nhấn ""Cá nhân""
+3. Nhấn ""Thêm kinh nghiệm"" ở lịch sử làm việc
+4. Nhập Tên công ty/ tổ chức
+5. Nhập chức danh/ vị trí
+6. Nhập ngày bắt đầu trước thời gian hiện tại
+7.Nhập ngày kết thúc
+8. nhập mô tả công việc
+9. nhấn ""Thêm kinh nghiệm""
+
+--- Test Data ---
+Tên công ty: CreativeFlow Agency
+Vị trí : Product Designer
+Ngày Bắt đầu: tháng 10/2028
+Ngày kết thúc: Tháng 5/2023
+
+--- Expected Result ---
+Hiển thị thông báo"" Lỗi ngày""
+
+--- Actual Result ---
+Hiển thị thông báo"" Thành công"", hệ thống tự động lưu thông tin",High,Profile
+Bug,[BUG][TC_CANDIDATE_014] Chọn ngày kết thúc sau thời gian hiện tại để thêm vào kinh nghiệm làm việc,"TC ID: TC_CANDIDATE_014
+Scenario ID: TS_CANDIDATE_001
+Module: Profile
+Role: Ứng viên
+Loại (GUI/Function): 
+Người thực hiện: TRƯƠNG THỊ HƯƠNG LAN
+Kết quả (Status): Fail
+Defect ID: 
+
+--- Pre-conditions ---
+Đã login. Đang ở màn hình CV Builder.
+
+--- Test Steps ---
+1. Truy cập vào trang cá nhân
+2.Nhấn ""Cá nhân""
+3. Nhấn ""Thêm kinh nghiệm"" ở lịch sử làm việc
+4. Nhập Tên công ty/ tổ chức
+5. Nhập chức danh/ vị trí
+6. Nhập ngày bắt đầu là hôm nay
+7.Nhập ngày kết thúc
+8. nhập mô tả công việc
+11. nhấn ""Thêm kinh nghiệm""
+
+--- Test Data ---
+Tên công ty: CreativeFlow Agency
+Vị trí : Product Designer
+Ngày Bắt đầu: tháng 10/2021
+Ngày kết thúc: Tháng 5/2027
+
+--- Expected Result ---
+Hiển thị thông báo"" Lỗi ngày""
+
+--- Actual Result ---
+Hiển thị thông báo"" Thành công"", hệ thống tự động lưu thông tin",High,Profile
+Bug,[BUG][TC_CANDIDATE_017] Chọn mức lương mong muốn là số âm,"TC ID: TC_CANDIDATE_017
+Scenario ID: TS_CANDIDATE_001
+Module: Profile
+Role: Ứng viên
+Loại (GUI/Function): 
+Người thực hiện: TRƯƠNG THỊ HƯƠNG LAN
+Kết quả (Status): Fail
+Defect ID: 
+
+--- Pre-conditions ---
+Đã login. Đang ở màn hình CV Builder.
+
+--- Test Steps ---
+1. Truy cập vào trang cá nhân
+2.Nhấn ""Cá nhân""
+3. Nhấn ""Thêm kinh nghiệm"" ở lịch sử làm việc
+4. Nhập Tên công ty/ tổ chức
+5. Nhập chức danh/ vị trí
+6. Nhập ngày bắt đầu hợp lệ
+7.Nhập ngày kết thúc là hôm nay
+8. nhập mô tả công việc
+14. nhấn ""Thêm kinh nghiệm""
+
+--- Test Data ---
+mức lương: -5
+
+--- Expected Result ---
+Hiển thị thông báo"" Lỗi""
+
+--- Actual Result ---
+Hiển thị thông báo"" Thành công"", hệ thống tự động lưu thông tin",High,Profile
+Bug,[BUG][TC_CANDIDATE_019] Chọn ngày sinh trước ngày hiện tại và không đủ tuổi vị thành niên,"TC ID: TC_CANDIDATE_019
+Scenario ID: TS_CANDIDATE_001
+Module: Profile
+Role: Ứng viên
+Loại (GUI/Function): 
+Người thực hiện: TRƯƠNG THỊ HƯƠNG LAN
+Kết quả (Status): Fail
+Defect ID: 
+
+--- Pre-conditions ---
+Đã login. Đang ở màn hình CV Builder.
+
+--- Test Steps ---
+1. Truy cập vào trang cá nhân
+2.Nhấn ""Cá nhân""
+3. Nhấn ""Chỉnh sửa"" ở thông tin nghề nghiệp
+4. điền các trường bắt buộc
+5. điền mức lương mong muốn là số âm
+7. Nhấn ""lưu thay đổi hồ sơ""
+
+--- Test Data ---
+ngày sinh 29/10/2025
+
+--- Expected Result ---
+Hiển thị thông báo"" Lỗi không đủ tuổi""
+
+--- Actual Result ---
+Hiển thị thông báo"" Thành công"", hệ thống tự động lưu thông tin",High,Profile
+Bug,[BUG][TC_CANDIDATE_020] Chọn ngày sinh là ngày hiện tại,"TC ID: TC_CANDIDATE_020
+Scenario ID: TS_CANDIDATE_001
+Module: Profile
+Role: Ứng viên
+Loại (GUI/Function): 
+Người thực hiện: TRƯƠNG THỊ HƯƠNG LAN
+Kết quả (Status): Fail
+Defect ID: 
+
+--- Pre-conditions ---
+Đã login. Đang ở màn hình CV Builder.
+
+--- Test Steps ---
+1. Truy cập vào trang cá nhân
+2.Nhấn ""Cá nhân""
+3. Nhấn ""Chỉnh sửa"" ở thông tin nghề nghiệp
+4. điền các trường bắt buộc
+5. điền ngày sinh trước ngày hiện tại và đủ tuổi vị thành niên
+8. Nhấn ""lưu thay đổi hồ sơ""
+
+--- Test Data ---
+ngày sinh: ngày hiện tại
+
+--- Expected Result ---
+Hiển thị thông báo"" Lỗi không đủ tuổi""
+
+--- Actual Result ---
+Hiển thị thông báo"" Thành công"", hệ thống tự động lưu thông tin",High,Profile
+Bug,[BUG][TC_CANDIDATE_021] Chọn ngày sinh sau ngày hiện tại,"TC ID: TC_CANDIDATE_021
+Scenario ID: TS_CANDIDATE_001
+Module: Profile
+Role: Ứng viên
+Loại (GUI/Function): 
+Người thực hiện: TRƯƠNG THỊ HƯƠNG LAN
+Kết quả (Status): Fail
+Defect ID: 
+
+--- Pre-conditions ---
+Đã login. Đang ở màn hình CV Builder.
+
+--- Test Steps ---
+1. Truy cập vào trang cá nhân
+2.Nhấn ""Cá nhân""
+3. Nhấn ""Chỉnh sửa"" ở thông tin nghề nghiệp
+4. điền các trường bắt buộc
+5. điền ngày sinh trước ngày hiện tại và không đủ tuổi vị thành niên
+9. Nhấn ""lưu thay đổi hồ sơ""
+
+--- Test Data ---
+ngày sinh: tháng 10/2031
+
+--- Expected Result ---
+Hiển thị thông báo"" Lỗi không đủ tuổi""
+
+--- Actual Result ---
+Hiển thị thông báo"" Thành công"", hệ thống tự động lưu thông tin",High,Profile
+Bug,"[BUG][TC_EMP_005] Nhập Website, SĐT và Logo URL sai định dạng (theo hướng dẫn mục Format Validation)","TC ID: TC_EMP_005
+Scenario ID: TS_EMP_001
+Module: Employer
+Role: 
+Loại (GUI/Function): 
+Người thực hiện: ĐẶNG QUỐC AN
+Kết quả (Status): Fail
+Defect ID: 
+
+--- Pre-conditions ---
+Đã đăng nhập tài khoản Employer A (employerA@gmail.com), đang ở /Employer/CompanyProfile. (Code hiện chỉ validate Tên và Email.)
+
+--- Test Steps ---
+1. Xóa trắng ô Tên công ty.
+2. Bấm lưu.
+
+--- Test Data ---
+Website='abc xyz', Phone='abc123', LogoUrl='javascript:alert(1)'
+
+--- Expected Result ---
+Hệ thống báo lỗi đúng trường vi phạm và không lưu dữ liệu sai; không thực thi script từ Logo URL; không hiển thị ảnh vỡ.
+
+--- Actual Result ---
+Không báo lỗi và vẫn lưu thông tin",Medium,Employer
+Bug,[BUG][TC_EMP_011] Hạn nộp hồ sơ nằm trong quá khứ,"TC ID: TC_EMP_011
+Scenario ID: TS_EMP_002
+Module: Employer
+Role: 
+Loại (GUI/Function): 
+Người thực hiện: ĐẶNG QUỐC AN
+Kết quả (Status): Fail
+Defect ID: 
+
+--- Pre-conditions ---
+Đã đăng nhập tài khoản Employer A (employerA@gmail.com), ví có tối thiểu 20 Token, đang ở /Employer/CreateJob.
+
+--- Test Steps ---
+1. Nhập đủ các trường khác, để trống Mô tả.
+2. Bấm Đăng tin.
+
+--- Test Data ---
+Deadline=hôm nay-1 ngày
+
+--- Expected Result ---
+Hệ thống từ chối và báo hạn nộp phải sau ngày hiện tại; không tạo tin; không trừ Token.
+
+--- Actual Result ---
+Hệ thông vẫn tạo tin tuyển dụng",High,Employer
+Bug,[BUG][TC_EMP_012] Lương tối thiểu lớn hơn lương tối đa,"TC ID: TC_EMP_012
+Scenario ID: TS_EMP_002
+Module: Employer
+Role: 
+Loại (GUI/Function): 
+Người thực hiện: ĐẶNG QUỐC AN
+Kết quả (Status): Fail
+Defect ID: 
+
+--- Pre-conditions ---
+Đã đăng nhập tài khoản Employer A (employerA@gmail.com), ví có tối thiểu 20 Token, đang ở /Employer/CreateJob.
+
+--- Test Steps ---
+1. Xóa Tên công ty, Địa điểm làm việc và Hạn nộp.
+2. Bấm Đăng tin.
+
+--- Test Data ---
+SalaryMin=30000000, SalaryMax=15000000
+
+--- Expected Result ---
+Hệ thống báo khoảng lương không hợp lệ; không tạo tin; không trừ Token.
+
+--- Actual Result ---
+Hệ thông vẫn tạo tin tuyển dụng",High,Employer
+Bug,[BUG][TC_EMP_014] Không nhập lương thì lưu là 'Thỏa thuận',"TC ID: TC_EMP_014
+Scenario ID: TS_EMP_002
+Module: Employer
+Role: 
+Loại (GUI/Function): 
+Người thực hiện: ĐẶNG QUỐC AN
+Kết quả (Status): Fail
+Defect ID: 
+
+--- Pre-conditions ---
+Đã đăng nhập tài khoản Employer A (employerA@gmail.com), ví có tối thiểu 20 Token, đang ở /Employer/CreateJob.
+
+--- Test Steps ---
+1. Nhập SalaryMin lớn hơn SalaryMax.
+2. Bấm Đăng tin.
+
+--- Test Data ---
+SalaryMin='', SalaryMax=''
+
+--- Expected Result ---
+Tin được tạo; trường Lương hiển thị 'Thỏa thuận'.
+
+--- Actual Result ---
+Hệ thông bắt buộc nhập số lương, không tạo tin",Low,Employer
+Bug,[BUG][TC_EMP_037] Hủy lệnh nạp Token đang chờ duyệt (theo hướng dẫn; code hiện chưa có),"TC ID: TC_EMP_037
+Scenario ID: TS_EMP_007
+Module: Employer
+Role: 
+Loại (GUI/Function): 
+Người thực hiện: ĐẶNG QUỐC AN
+Kết quả (Status): Fail
+Defect ID: 
+
+--- Pre-conditions ---
+Đã đăng nhập tài khoản Employer A (employerA@gmail.com), có 1 lệnh mua Token ở trạng thái 'Đang chờ duyệt'.
+
+--- Test Steps ---
+1. Gửi POST /Employer/BuyToken với packageId không tồn tại.
+
+--- Test Data ---
+Giao dịch Pending
+
+--- Expected Result ---
+Lệnh được hủy, trạng thái cập nhật và Admin không còn thấy lệnh chờ duyệt đó.
+
+--- Actual Result ---
+Không có nút hủy",Low,Employer
+Bug,[BUG][TC_ADM_004] Khóa / mở khóa tài khoản người dùng (theo hướng dẫn; code hiện chưa có),"TC ID: TC_ADM_004
+Scenario ID: TS_ADM_001
+Module: Admin
+Role: 
+Loại (GUI/Function): 
+Người thực hiện: ĐẶNG QUỐC AN
+Kết quả (Status): Fail
+Defect ID: 
+
+--- Pre-conditions ---
+Đã đăng nhập tài khoản Admin (admin@gmail.com).
+
+--- Test Steps ---
+1. Truy cập /Admin/Users.
+2. Kiểm tra các cột và nhãn vai trò.
+
+--- Test Data ---
+User test: candidate@gmail.com
+
+--- Expected Result ---
+User bị khóa không đăng nhập được và hiển thị thông báo phù hợp; mở khóa thì đăng nhập lại bình thường.
+
+--- Actual Result ---
+Không có nút khóa",Medium,Admin
+Bug,[BUG][TC_ADM_005] Tìm kiếm tài khoản theo email/họ tên (theo hướng dẫn; code hiện chưa có),"TC ID: TC_ADM_005
+Scenario ID: TS_ADM_001
+Module: Admin
+Role: 
+Loại (GUI/Function): 
+Người thực hiện: ĐẶNG QUỐC AN
+Kết quả (Status): Fail
+Defect ID: 
+
+--- Pre-conditions ---
+Đã đăng nhập tài khoản Admin (admin@gmail.com).
+
+--- Test Steps ---
+1. Truy cập /Admin/Employers.
+2. Bấm vào link Website của một công ty.
+
+--- Test Data ---
+keyword='candidate@gmail.com'
+
+--- Expected Result ---
+Chỉ hiển thị tài khoản khớp từ khóa.
+
+--- Actual Result ---
+Không có ô tìm kiếm",Low,Admin
+Bug,[BUG][TC_ADM_009] Từ chối tin kèm lý do (theo hướng dẫn; code hiện chưa có),"TC ID: TC_ADM_009
+Scenario ID: TS_ADM_002
+Module: Admin
+Role: 
+Loại (GUI/Function): 
+Người thực hiện: ĐẶNG QUỐC AN
+Kết quả (Status): Fail
+Defect ID: 
+
+--- Pre-conditions ---
+Đã đăng nhập tài khoản Admin (admin@gmail.com). Có tin Id=Y ở trạng thái 'Đang chờ'.
+
+--- Test Steps ---
+1. Đăng nhập ứng viên (hoặc chưa đăng nhập).
+2. Tìm tin X ở /Job/Index.
+3. Mở /Job/Details/X.
+
+--- Test Data ---
+reason='Nội dung tuyển dụng không rõ ràng'
+
+--- Expected Result ---
+Có ô nhập lý do từ chối; lý do được gửi/hiển thị cho nhà tuyển dụng.
+
+--- Actual Result ---
+Không có ô nhập lý do",Medium,Admin
+Bug,[BUG][TC_JOB_004] Tìm kiếm việc làm theo địa điểm 'TP. Hồ Chí Minh',"TC ID: TC_JOB_004
+Scenario ID: TS_JOB_001
+Module: Job
+Role: Ứng viên
+Loại (GUI/Function): Function
+Người thực hiện: HUỲNH MINH KHÔI
+Kết quả (Status): Fail
+Defect ID: BUG-JOB-008
+
+--- Pre-conditions ---
+Đã đăng nhập. Đang ở trang /Job/Index. Kiểm tra bảng jn_jobs trong Database: cột địa điểm (location) đang lưu nhiều kiểu chữ khác nhau là 'Hồ Chí Minh', 'Hồ Chí Minh, VN', 'Hồ chí minh', 'hcm'.
+
+--- Test Steps ---
+1. Nhập địa điểm 'TP. Hồ Chí Minh' vào ô Thành phố.
+2. Bấm nút 'Tìm Kiếm'.
+
+--- Test Data ---
+location = 'TP. Hồ Chí Minh'
+
+--- Expected Result ---
+Hệ thống hiểu 'TP. Hồ Chí Minh' là Thành phố Hồ Chí Minh và hiển thị đầy đủ các công việc tại khu vực này.
+
+--- Actual Result ---
+Không đạt (Fail): Hệ thống trả về 0 công việc ('Không tìm thấy công việc nào phù hợp'). Nguyên nhân: Code chỉ so khớp chữ giống hệt nhau, mà trong bảng jn_jobs lại lưu là 'Hồ Chí Minh' hoặc 'hcm' (không có chữ 'TP.' ở đầu) nên không tìm ra bài nào.",High,Job
+Bug,[BUG][TC_JOB_005] Tìm kiếm khi gõ dư khoảng trắng ở đầu/cuối từ khóa hoặc kèm ký tự thẻ HTML,"TC ID: TC_JOB_005
+Scenario ID: TS_JOB_001
+Module: Job
+Role: Ứng viên
+Loại (GUI/Function): Function
+Người thực hiện: HUỲNH MINH KHÔI
+Kết quả (Status): Fail
+Defect ID: BUG-JOB-001
+
+--- Pre-conditions ---
+Đã đăng nhập. Đang ở trang /Job/Index. Trong bảng jn_jobs có công việc chứa chữ 'Frontend'.
+
+--- Test Steps ---
+1. Nhập từ khóa có dấu cách thừa ở hai đầu: '   Frontend   ' hoặc 'Frontend <script>alert(1)</script>' vào ô tìm kiếm.
+2. Bấm nút 'Tìm Kiếm'.
+
+--- Test Data ---
+keyword = '   Frontend   '
+
+--- Expected Result ---
+Hệ thống tự động xóa bỏ khoảng trắng thừa ở hai đầu từ khóa và lọc bỏ ký tự lạ, vẫn tìm ra được các công việc 'Frontend Developer', đồng thời không bị bật hộp thoại mã độc.
+
+--- Actual Result ---
+Không đạt (Fail): Trang web không bị chạy mã độc, nhưng trong code tìm kiếm (JobController) quên dùng lệnh cắt khoảng trắng thừa (.Trim()) trước khi đem đi so sánh với Database, khiến gõ dư dấu cách ở hai đầu là không tìm ra công việc nào (0 kết quả).",High,Job
+Bug,[BUG][TC_JOB_006] Lọc việc làm theo Kinh nghiệm '1 - 3 năm' (Đối chiếu F12 và Database),"TC ID: TC_JOB_006
+Scenario ID: TS_JOB_002
+Module: Job
+Role: Ứng viên
+Loại (GUI/Function): Function
+Người thực hiện: HUỲNH MINH KHÔI
+Kết quả (Status): Fail
+Defect ID: BUG-JOB-007
+
+--- Pre-conditions ---
+Đã đăng nhập. Đang ở trang /Job/Index. Bấm F12 soi ô checkbox Kinh nghiệm thấy value='1 - 3 năm' (có dấu cách quanh dấu gạch ngang). Nhưng trong bảng jn_jobs, các tin mới do Nhà tuyển dụng đăng (ID=23, 32, 43, 44) lại lưu cột experience='1-3 năm' (viết liền không có dấu cách).
+
+--- Test Steps ---
+1. Tích chọn ô kinh nghiệm '1 - 3 năm' ở cột bộ lọc bên trái.
+2. Bấm nút 'Áp dụng lọc'.
+3. Kiểm tra xem tin 'Lập trình viên' (ID=23, kinh nghiệm '1-3 năm') có hiện ra không.
+
+--- Test Data ---
+experience = ['1 - 3 năm']
+
+--- Expected Result ---
+Hiển thị đầy đủ tất cả công việc yêu cầu kinh nghiệm từ 1 đến 3 năm trong hệ thống (bao gồm cả tin mẫu cũ và tin mới do Nhà tuyển dụng đăng).
+
+--- Actual Result ---
+Không đạt (Fail): Khi tích chọn '1 - 3 năm', hệ thống chỉ hiện các tin mẫu cũ có dấu cách, còn toàn bộ tin mới do Nhà tuyển dụng đăng (như ID=23 'Lập trình viên') bị bỏ sót hoàn toàn vì trang Đăng tin lưu '1-3 năm' không có dấu cách.",High,Job
+Bug,[BUG][TC_JOB_008] Lọc việc làm theo khoảng Mức lương từ 15 triệu đến 30 triệu VNĐ,"TC ID: TC_JOB_008
+Scenario ID: TS_JOB_002
+Module: Job
+Role: Ứng viên
+Loại (GUI/Function): Function
+Người thực hiện: HUỲNH MINH KHÔI
+Kết quả (Status): Fail
+Defect ID: BUG-JNT-05
+
+--- Pre-conditions ---
+Đã đăng nhập. Trong bảng jn_jobs có các tin ghi lương tiền Đô như ID=5 ('$1,000 - $1,500' ~ 25-37 triệu VNĐ), ID=13 ('$1,000 - $1,800') và tin ghi lương tiền Việt như ID=23 ('30000000 - 50000000').
+
+--- Test Steps ---
+1. Nhập ô lương Từ: 15000000 và Đến: 30000000.
+2. Bấm nút 'Áp dụng lọc'.
+
+--- Test Data ---
+minSalary = 15000000, maxSalary = 30000000
+
+--- Expected Result ---
+Hệ thống quy đổi hoặc nhận diện đúng đơn vị tiền tệ và hiển thị tất cả công việc có mức lương nằm trong khoảng 15 triệu đến 30 triệu VNĐ.
+
+--- Actual Result ---
+Không đạt (Fail): Hệ thống chỉ cắt lấy con số đầu tiên trong chuỗi lương và bỏ qua ký hiệu Đô la ($). Vì vậy lương '$1,000 - $1,500' bị máy chủ hiểu nhầm thành 1.000 đồng (1 nghìn đồng) nên bị loại khỏi bộ lọc 15-30 triệu; chỉ tìm ra duy nhất 1 bài ghi số tiền Việt là ID=23.",High,Job
+Bug,[BUG][TC_JOB_009] Kiểm tra khi nhập Mức lương tối thiểu (Từ) lớn hơn Mức lương tối đa (Đến),"TC ID: TC_JOB_009
+Scenario ID: TS_JOB_002
+Module: Job
+Role: Ứng viên
+Loại (GUI/Function): Function
+Người thực hiện: HUỲNH MINH KHÔI
+Kết quả (Status): Fail
+Defect ID: BUG-JNT-05
+
+--- Pre-conditions ---
+Đã đăng nhập. Đang ở trang /Job/Index.
+
+--- Test Steps ---
+1. Nhập ô lương Từ: 40000000 (40 triệu) và ô Đến: 20000000 (20 triệu).
+2. Bấm nút 'Áp dụng lọc'.
+
+--- Test Data ---
+minSalary = 40000000, maxSalary = 20000000
+
+--- Expected Result ---
+Hệ thống hiển thị câu thông báo nhắc người dùng: 'Mức lương tối thiểu không được lớn hơn mức lương tối đa'.
+
+--- Actual Result ---
+Không đạt (Fail): Hệ thống không kiểm tra so sánh 2 ô lương, vẫn đem đi lọc và trả về 0 công việc ('Không tìm thấy công việc nào phù hợp') mà không báo cho người dùng biết họ đã nhập ngược ô Từ và Đến.",Medium,Job
+Bug,[BUG][TC_JOB_013] Kiểm tra khi người dùng gõ số trang âm trên thanh địa chỉ (page = -5),"TC ID: TC_JOB_013
+Scenario ID: TS_JOB_003
+Module: Job
+Role: Ứng viên
+Loại (GUI/Function): Function
+Người thực hiện: HUỲNH MINH KHÔI
+Kết quả (Status): Fail
+Defect ID: BUG-JOB-002
+
+--- Pre-conditions ---
+Đã đăng nhập. Đang ở trang /Job/Index.
+
+--- Test Steps ---
+1. Trên thanh địa chỉ trình duyệt, gõ đường dẫn: http://localhost:5081/Job/Index?page=-5.
+2. Nhấn Enter và quan sát thanh phân trang.
+
+--- Test Data ---
+page = -5
+
+--- Expected Result ---
+Hệ thống tự động đưa số trang nhỏ hơn 1 về lại Trang 1, nút trang số '1' được tô màu cam đang chọn.
+
+--- Actual Result ---
+Không đạt (Fail): Trong code (JobController) quên kiểm tra nếu page < 1 thì đưa về 1, mà giữ nguyên số trang hiện tại là -5. Hệ quả là trên thanh phân trang không có nút số nào được tô màu cam đang chọn và vẫn hiện nút mũi tên lùi trang '«' dẫn về trang -6.",Low,Job
+Bug,[BUG][TC_JOB_015] Sắp xếp danh sách việc làm theo tiêu chí 'Lương cao nhất',"TC ID: TC_JOB_015
+Scenario ID: TS_JOB_003
+Module: Job
+Role: Ứng viên
+Loại (GUI/Function): Function
+Người thực hiện: HUỲNH MINH KHÔI
+Kết quả (Status): Fail
+Defect ID: BUG-JNT-05
+
+--- Pre-conditions ---
+Đã đăng nhập. Trong bảng jn_jobs có cả việc làm ghi lương tiền Đô như ID=20 ('$4,000 - $6,500' ~ 100-162 triệu VNĐ) và việc làm ghi lương tiền Việt như ID=24 ('2000000 - 3000000' tức 2-3 triệu VNĐ).
+
+--- Test Steps ---
+1. Tại hộp chọn Sắp xếp, đổi sang 'Lương cao nhất' (hộp chọn có gắn onchange tự động gửi form).
+2. Quan sát thứ tự các công việc hiển thị.
+
+--- Test Data ---
+sortOrder = 'salary_desc'
+
+--- Expected Result ---
+Công việc có giá trị lương thực tế cao nhất (như '$4,000 - $6,500' tương đương hơn 100 triệu VNĐ) phải được xếp ở đầu danh sách, cao hơn tin lương 2 triệu VNĐ.
+
+--- Actual Result ---
+Không đạt (Fail): Code chỉ lấy con số đầu tiên và không phân biệt tiền Đô ($) với tiền Việt (VNĐ). Do đó tin '$4,000 - $6,500' chỉ được tính là số 4.000 và bị xếp nằm dưới cả tin lương '2000000 - 3000000' (2 triệu đồng).",Medium,Job
+Bug,[BUG][TC_JOB_022] Gửi yêu cầu Lưu việc làm khi chưa đăng nhập tài khoản (Kiểm tra F12 Network),"TC ID: TC_JOB_022
+Scenario ID: TS_JOB_005
+Module: Job
+Role: Khách (Chưa đăng nhập)
+Loại (GUI/Function): Function
+Người thực hiện: HUỲNH MINH KHÔI
+Kết quả (Status): Fail
+Defect ID: BUG-JOB-003
+
+--- Pre-conditions ---
+Người dùng chưa đăng nhập (trạng thái Khách).
+
+--- Test Steps ---
+1. Gửi yêu cầu lưu công việc (POST /Job/ToggleSaveJob?jobId=1).
+2. Mở F12 tab Network quan sát phản hồi từ máy chủ.
+
+--- Test Data ---
+jobId = 1 (Chưa đăng nhập)
+
+--- Expected Result ---
+Máy chủ trả về dữ liệu thông báo yêu cầu đăng nhập: 'Vui lòng đăng nhập để lưu công việc.' đúng như câu lệnh đã viết trong hàm ToggleSaveJob.
+
+--- Actual Result ---
+Không đạt (Fail): Dù bên trong hàm ToggleSaveJob lập trình viên có viết câu 'Vui lòng đăng nhập để lưu công việc.', nhưng do ở đầu file JobController bị đặt lệnh chặn toàn bộ người chưa đăng nhập, nên máy chủ ép chuyển trang sang /Auth/Login ngay từ cửa, khiến đoạn code trả thông báo JSON không bao giờ chạy được.",Medium,Job
+Bug,[BUG][TC_JOB_027] Kiểm tra bắt buộc phải có CV: Nộp đơn nhưng chọn '-- Không gửi kèm CV --',"TC ID: TC_JOB_027
+Scenario ID: TS_JOB_006
+Module: Job
+Role: Ứng viên
+Loại (GUI/Function): Function
+Người thực hiện: HUỲNH MINH KHÔI
+Kết quả (Status): Fail
+Defect ID: BUG-JOB-004
+
+--- Pre-conditions ---
+Đã đăng nhập. Mở trang /Job/Apply/1. Bấm F12 soi hộp chọn <select name='cvId'> thấy dòng đầu tiên là <option value=''>-- Không gửi kèm CV (Chỉ gửi Thư giới thiệu) --</option>.
+
+--- Test Steps ---
+1. Mở trang /Job/Apply/{id}.
+2. Để hộp chọn CV ở dòng '-- Không gửi kèm CV (Chỉ gửi Thư giới thiệu) --'.
+3. Bấm nút 'Gửi Ứng Tuyển' và kiểm tra bảng jn_applications.
+
+--- Test Data ---
+cvId = null (Không chọn CV)
+
+--- Expected Result ---
+Theo quy tắc tuyển dụng, hệ thống phải chặn lại và hiện thông báo yêu cầu ứng viên bắt buộc phải đính kèm tệp CV mới được nộp đơn.
+
+--- Actual Result ---
+Không đạt (Fail): Hệ thống vẫn cho nộp đơn thành công mà không cần CV (và kể cả khi để trống luôn cả Thư giới thiệu!). Bằng chứng trong bảng jn_applications hiện có 3 dòng (id=24, id=27, id=28) có cột cv_id = null (và dòng 27, 28 có cả cover_letter = null) vẫn được lưu thành công.",High,Job
+Bug,[BUG][TC_JOB_033] Kiểm tra chặn nộp đơn khi gõ trực tiếp đường dẫn /Job/Apply/{id} vào tin đã hết hạn nộp,"TC ID: TC_JOB_033
+Scenario ID: TS_JOB_007
+Module: Job
+Role: Ứng viên
+Loại (GUI/Function): Function
+Người thực hiện: HUỲNH MINH KHÔI
+Kết quả (Status): Fail
+Defect ID: BUG-JOB-005
+
+--- Pre-conditions ---
+Đã đăng nhập. Trong bảng jn_jobs, tin ID=33 ('ShopeeFood') và ID=38 ('Lập trình viên .Net Junior') đã quá hạn hiển thị (expired_at < ngày hiện tại).
+
+--- Test Steps ---
+1. Gõ trực tiếp trên thanh địa chỉ trình duyệt: http://localhost:5081/Job/Apply/38 (hoặc /Job/Apply/33).
+2. Bấm nút 'Gửi Ứng Tuyển'.
+
+--- Test Data ---
+URL = /Job/Apply/38 (tin đã hết hạn từ 15/11/2026)
+
+--- Expected Result ---
+Hệ thống phải kiểm tra ngày hết hạn của tin, hiện thông báo 'Tin tuyển dụng đã hết hạn nhận hồ sơ' và không cho mở biểu mẫu nộp đơn.
+
+--- Actual Result ---
+Không đạt (Fail): Hàm Apply và ApplyPost trong JobController chỉ kiểm tra mã công việc có tồn tại hay không chứ quên kiểm tra ngày hết hạn (ExpiredAt), nên ứng viên gõ link /Job/Apply/38 vẫn mở được form và nộp đơn vào tin đã hết hạn bình thường.",High,Job
+Bug,[BUG][TC_JOB_036] Kiểm tra F12 khung tóm tắt thông tin công việc ở đầu trang nộp hồ sơ (/Job/Apply/1),"TC ID: TC_JOB_036
+Scenario ID: TS_JOB_008
+Module: Job
+Role: Ứng viên
+Loại (GUI/Function): GUI
+Người thực hiện: HUỲNH MINH KHÔI
+Kết quả (Status): Fail
+Defect ID: BUG-JOB-006
+
+--- Pre-conditions ---
+Đã đăng nhập. Đang mở trang nộp đơn /Job/Apply/1 (Công việc ID=1 có mức lương '$2,500 - $4,000').
+
+--- Test Steps ---
+1. Quan sát khung tóm tắt công việc ở ngay phía trên biểu mẫu nộp đơn (dòng 37-43 file Apply.cshtml).
+2. Kiểm tra xem có hiển thị Mức lương và Địa điểm của công việc không.
+
+--- Test Data ---
+jobId = 1 (Salary = '$2,500 - $4,000')
+
+--- Expected Result ---
+Khung tóm tắt ở đầu trang nộp đơn hiển thị đầy đủ: Logo công ty, Tên công việc, Tên công ty tuyển dụng và Mức lương dự kiến để ứng viên đối chiếu trước khi nộp.
+
+--- Actual Result ---
+Không đạt (Fail): Kiểm tra F12 giao diện (Views/Job/Apply.cshtml dòng 37-43) chỉ in ra Logo, Tên công việc và Tên công ty; bị thiếu mất thông tin Mức lương và Địa điểm làm việc trên khung tóm tắt.",Low,Job
+Bug,[BUG][TC_JOB_040] Khách chưa đăng nhập bấm vào trang Tìm việc (/Job/Index) hoặc Xem chi tiết (/Job/Details/1),"TC ID: TC_JOB_040
+Scenario ID: TS_JOB_010
+Module: Job
+Role: Khách (Chưa đăng nhập)
+Loại (GUI/Function): Function
+Người thực hiện: HUỲNH MINH KHÔI
+Kết quả (Status): Fail
+Defect ID: BUG-JOB-009
+
+--- Pre-conditions ---
+Người dùng chưa đăng nhập (trạng thái Khách vãng lai).
+
+--- Test Steps ---
+1. Từ Trang chủ, bấm vào menu 'Tìm Việc' (hoặc mở /Job/Index).
+2. Mở thử trang chi tiết một công việc /Job/Details/1.
+
+--- Test Data ---
+Chưa đăng nhập
+
+--- Expected Result ---
+Khách chưa đăng nhập vẫn phải xem được danh sách việc làm và nội dung chi tiết công việc (giống các trang tuyển dụng thực tế), chỉ khi nào bấm nộp đơn mới bắt đăng nhập.
+
+--- Actual Result ---
+Không đạt (Fail): Lập trình viên đặt lệnh bắt buộc đăng nhập ([Authorize]) ở ngay đầu file JobController.cs (dòng 14), làm khóa kín toàn bộ trang Tìm việc. Khách vừa bấm vào 'Tìm Việc' là bị đẩy ngay sang trang Đăng nhập (/Auth/Login).",High,Job
+Bug,"[BUG][TC_JOB_041] Kiểm tra F12 các nút 'Chia sẻ', 'Báo cáo công việc', 'Xem hồ sơ công ty' và 'Đăng ký nhận thông báo' trên trang Chi tiết việc làm","TC ID: TC_JOB_041
+Scenario ID: TS_JOB_011
+Module: Job
+Role: Ứng viên
+Loại (GUI/Function): GUI
+Người thực hiện: HUỲNH MINH KHÔI
+Kết quả (Status): Fail
+Defect ID: BUG-JOB-010
+
+--- Pre-conditions ---
+Đã đăng nhập. Đang mở trang /Job/Details/1. Bật F12 tab Elements để soi mã HTML của các nút ở cột bên phải (dòng 223-253 file Details.cshtml).
+
+--- Test Steps ---
+1. Bấm vào nút 'Chia sẻ' và link '⚠️ Báo cáo công việc này'.
+2. Bấm vào nút 'Xem hồ sơ công ty' và link website công ty.
+3. Nhập email vào ô 'Nhận thông báo việc làm' rồi bấm nút 'Đăng ký'.
+
+--- Test Data ---
+Các nút ở cột phải trang /Job/Details/1
+
+--- Expected Result ---
+Bấm nút 'Chia sẻ' phải sao chép được link; bấm 'Báo cáo' mở hộp thoại báo cáo; bấm 'Xem hồ sơ công ty' mở trang thông tin công ty; bấm 'Đăng ký' lưu được email nhận thông báo.
+
+--- Actual Result ---
+Không đạt (Fail): Soi F12 (Details.cshtml dòng 223-253) thấy cả 4 nút và link này đều chỉ là giao diện vẽ tĩnh (thẻ <button> không gắn sự kiện onclick, thẻ <a href='#'>, ô nhập email không nằm trong thẻ <form>), nên bấm vào hoàn toàn không có tác dụng gì.",Low,Job
+Bug,[BUG][TC_JOB_042] Kiểm tra F12 bấm vào thẻ 'Việc làm liên quan' ở cuối trang Chi tiết việc làm (/Job/Details/1),"TC ID: TC_JOB_042
+Scenario ID: TS_JOB_011
+Module: Job
+Role: Ứng viên
+Loại (GUI/Function): GUI
+Người thực hiện: HUỲNH MINH KHÔI
+Kết quả (Status): Fail
+Defect ID: BUG-JOB-010
+
+--- Pre-conditions ---
+Đã đăng nhập. Đang mở trang /Job/Details/1 và cuộn xuống mục 'Việc làm liên quan' ở cuối trang.
+
+--- Test Steps ---
+1. Đưa chuột bấm vào tiêu đề hoặc khung thẻ của một công việc trong mục 'Việc làm liên quan'.
+2. Bật F12 soi mã HTML của khối Việc làm liên quan (dòng 265-281 file Details.cshtml).
+
+--- Test Data ---
+Mục Việc làm liên quan cuối trang /Job/Details/1
+
+--- Expected Result ---
+Khi bấm vào tên hoặc thẻ công việc liên quan, trình duyệt phải chuyển sang trang chi tiết (/Job/Details/{id}) của công việc đó.
+
+--- Actual Result ---
+Không đạt (Fail): Soi F12 thấy thẻ Việc làm liên quan chỉ dùng thẻ <h6> và <div> bình thường để in chữ, hoàn toàn quên gắn thẻ liên kết <a href='/Job/Details/...'>, nên người dùng không thể bấm vào để xem công việc liên quan được.",Medium,Job
+Bug,[BUG][TC_JOB_043] Kiểm tra mở trực tiếp trang Chi tiết (/Job/Details/33) của tin tuyển dụng đã hết hạn,"TC ID: TC_JOB_043
+Scenario ID: TS_JOB_011
+Module: Job
+Role: Ứng viên
+Loại (GUI/Function): Function
+Người thực hiện: HUỲNH MINH KHÔI
+Kết quả (Status): Fail
+Defect ID: BUG-JOB-005
+
+--- Pre-conditions ---
+Đã đăng nhập. Trong bảng jn_jobs, tin ID=33 ('ShopeeFood') có Status='Published' nhưng cột expired_at='2026-09-10' (đã hết hạn hơn 2 tháng).
+
+--- Test Steps ---
+1. Gõ đường dẫn trực tiếp: http://localhost:5081/Job/Details/33.
+2. Quan sát trang chi tiết và nút 'Ứng tuyển ngay'.
+
+--- Test Data ---
+id = 33 (expired_at = 10/09/2026)
+
+--- Expected Result ---
+Hệ thống phải ẩn bài đăng đã hết hạn hoặc khóa nút 'Ứng tuyển ngay' và hiện nhãn báo 'Đã hết hạn nộp hồ sơ'.
+
+--- Actual Result ---
+Không đạt (Fail): Hàm Details trong JobController (dòng 148) chỉ kiểm tra Status == 'Published' mà không kiểm tra ngày hết hạn (ExpiredAt), nên trang chi tiết của tin đã hết hạn vẫn mở bình thường và nút màu cam 'Ứng tuyển ngay' vẫn sáng cho phép bấm nộp đơn.",High,Job
+Bug,[BUG][TC_JOB_044] Kiểm tra mở trực tiếp trang Nộp đơn (/Job/Apply/30) của tin đang Chờ duyệt (Pending) hoặc Bị từ chối (ID=36),"TC ID: TC_JOB_044
+Scenario ID: TS_JOB_011
+Module: Job
+Role: Ứng viên
+Loại (GUI/Function): Function
+Người thực hiện: HUỲNH MINH KHÔI
+Kết quả (Status): Fail
+Defect ID: BUG-JOB-005
+
+--- Pre-conditions ---
+Đã đăng nhập. Trong bảng jn_jobs, tin ID=30 ('Lập trình viên Huflit') đang có Status='Pending' (Chờ duyệt) và tin ID=36 có Status='Rejected' (Bị từ chối).
+
+--- Test Steps ---
+1. Gõ đường dẫn: http://localhost:5081/Job/Apply/30 (hoặc /Job/Apply/36).
+2. Bấm nút 'Gửi Ứng Tuyển' và kiểm tra bảng jn_applications.
+
+--- Test Data ---
+id = 30 (Status = 'Pending'), id = 36 (Status = 'Rejected')
+
+--- Expected Result ---
+Hệ thống phải chặn hoàn toàn không cho mở trang nộp đơn và không cho gửi hồ sơ vào các tin chưa được Admin duyệt hoặc đã bị từ chối.
+
+--- Actual Result ---
+Không đạt (Fail): Trang /Job/Details/30 thì chặn đúng, nhưng trang nộp đơn /Job/Apply/30 và hàm ApplyPost lại không kiểm tra cột Status == 'Published'. Bằng chứng trong bảng jn_applications có dòng id=27 vừa nộp đơn thành công vào tin ID=30 ngày 22/11/2026 dù tin này đang ở trạng thái Pending!",High,Job
+Bug,[BUG][TC_JOB_045] Kiểm tra bấm xem chi tiết công việc từ mục 'Việc làm đã lưu' trong trang Hồ sơ cá nhân (/Profile),"TC ID: TC_JOB_045
+Scenario ID: TS_JOB_012
+Module: Job
+Role: Ứng viên
+Loại (GUI/Function): Function
+Người thực hiện: HUỲNH MINH KHÔI
+Kết quả (Status): Fail
+Defect ID: BUG-JOB-011
+
+--- Pre-conditions ---
+Đã đăng nhập tài khoản Ứng viên có lưu công việc. Mở trang Hồ sơ cá nhân (/Profile).
+
+--- Test Steps ---
+1. Tại trang /Profile, kéo xuống mục 'Việc làm đã lưu' hoặc 'Lịch sử ứng tuyển'.
+2. Bấm F12 soi đường dẫn nút xem công việc (dòng 825 và 855 file Profile/Index.cshtml) rồi bấm vào.
+
+--- Test Data ---
+Đường dẫn trên trang /Profile: /Job/Detail/{id}
+
+--- Expected Result ---
+Mở đúng trang chi tiết công việc /Job/Details/{id} mà không bị lỗi.
+
+--- Actual Result ---
+Không đạt (Fail): Trong file giao diện Profile/Index.cshtml (dòng 825 và 855), lập trình viên gõ đường dẫn là '/Job/Detail/{id}' (thiếu mất chữ 's' ở cuối chữ Details), trong khi tên hàm bên JobController là 'Details'. Do đó khi bấm vào sẽ bị văng ra trang lỗi 404 Không tìm thấy trang.",High,Job
+Bug,"[BUG][TC_JOB_047] Tìm kiếm việc làm theo tên kỹ năng trong cột Tags (Ví dụ: 'Figma', 'C#', 'Docker')","TC ID: TC_JOB_047
+Scenario ID: TS_JOB_001
+Module: Job
+Role: Ứng viên
+Loại (GUI/Function): Function
+Người thực hiện: HUỲNH MINH KHÔI
+Kết quả (Status): Fail
+Defect ID: BUG-JOB-012
+
+--- Pre-conditions ---
+Đã đăng nhập. Trên trang /Job/Index, dòng chữ gợi ý trong ô tìm kiếm ghi rõ: 'Vị trí tuyển dụng, tên công ty, kỹ năng...'. Trong bảng jn_jobs có tin ID=1, 8, 20 chứa Tag 'Figma' và tin ID=6, 15, 23, 24 chứa Tag 'C#'.
+
+--- Test Steps ---
+1. Nhập tên kỹ năng 'Figma' (hoặc 'C#' hoặc 'Docker') vào ô tìm kiếm từ khóa trên trang /Job/Index.
+2. Bấm nút 'Tìm Kiếm'.
+
+--- Test Data ---
+keyword = 'Figma' (có trong cột tags của ID=1, 8, 20)
+
+--- Expected Result ---
+Vì ô tìm kiếm ghi gợi ý cho phép tìm theo 'kỹ năng...', hệ thống phải tìm cả trong cột kỹ năng (Tags) của bảng jn_jobs và hiển thị các công việc có Tag 'Figma'.
+
+--- Actual Result ---
+Không đạt (Fail): Khi gõ 'Figma' hoặc 'C#' hoặc 'Docker', hệ thống trả về 0 công việc! Nguyên nhân: Trong file JobController.cs (dòng 48-54), lệnh tìm kiếm chỉ kiểm tra Tên công việc (Title) và Tên công ty (CompanyName) chứ quên không kiểm tra cột kỹ năng (j.Tags).",High,Job
+Bug,[BUG][TC_JOB_050] Kiểm tra F12 danh sách gợi ý Địa điểm (<datalist id='locationList'>) lấy từ Database,"TC ID: TC_JOB_050
+Scenario ID: TS_JOB_001
+Module: Job
+Role: Ứng viên
+Loại (GUI/Function): GUI
+Người thực hiện: HUỲNH MINH KHÔI
+Kết quả (Status): Fail
+Defect ID: BUG-JOB-008
+
+--- Pre-conditions ---
+Đã đăng nhập. Đang ở trang /Job/Index. Bấm F12 soi thẻ <datalist id='locationList'> dưới ô nhập Thành phố (dòng 188-196 file Job/Index.cshtml).
+
+--- Test Steps ---
+1. Bấm chuột vào ô 'Thành phố, khu vực...' trên trang /Job/Index.
+2. Bật F12 xem các thẻ <option> bên trong <datalist id='locationList'>.
+
+--- Test Data ---
+Dữ liệu cột location từ bảng jn_jobs
+
+--- Expected Result ---
+Danh sách gợi ý chỉ hiển thị tên các Tỉnh/Thành phố đã được chuẩn hóa gọn gàng (ví dụ: 'Hồ Chí Minh', 'Hà Nội', 'Đà Nẵng'), không bị trùng lặp nhiều kiểu viết.
+
+--- Actual Result ---
+Không đạt (Fail): Soi F12 thấy danh sách gợi ý lấy trực tiếp từ cột location chưa chuẩn hóa trong bảng jn_jobs, dẫn đến hiện ra cả 'Hồ Chí Minh', 'Hồ Chí Minh, VN', 'hcm' khiến người dùng chọn 'Hồ Chí Minh, VN' sẽ không tìm thấy các tin lưu là 'Hồ Chí Minh' hoặc 'hcm'.",Low,Job
+Bug,[BUG][TC_JOB_051] Kiểm tra F12 thuộc tính 2 ô nhập Mức lương (Từ - Đến) trên trang Tìm việc (/Job/Index),"TC ID: TC_JOB_051
+Scenario ID: TS_JOB_002
+Module: Job
+Role: Ứng viên
+Loại (GUI/Function): GUI
+Người thực hiện: HUỲNH MINH KHÔI
+Kết quả (Status): Fail
+Defect ID: BUG-JNT-05
+
+--- Pre-conditions ---
+Đã đăng nhập. Đang ở trang /Job/Index. Bấm F12 soi 2 thẻ <input type='number' name='minSalary'> và <input type='number' name='maxSalary'> (dòng 252-254 file Job/Index.cshtml).
+
+--- Test Steps ---
+1. Soi F12 kiểm tra thuộc tính min, step, placeholder của 2 ô nhập Mức lương.
+2. Thử bấm mũi tên giảm xuống số âm (ví dụ -1000000) hoặc gõ số '12' (ý định lọc 12 triệu) rồi bấm 'Áp dụng lọc'.
+
+--- Test Data ---
+minSalary = -1000000 hoặc maxSalary = 12
+
+--- Expected Result ---
+Ô nhập lương phải có thuộc tính min='0' để chặn gõ số âm, và phải có ghi chú rõ đơn vị (hoặc chọn theo mức triệu đồng) để người dùng không gõ nhầm số '12' thành 12 đồng.
+
+--- Actual Result ---
+Không đạt (Fail): Soi F12 thấy cả 2 ô <input type='number'> đều thiếu thuộc tính min='0' nên bấm mũi tên lùi xuống được số âm (-1000000). Ngoài ra ô chỉ ghi 'Từ - Đến' không nhắc nhập đủ 6 số 0, nên khi người dùng gõ '0 - 12' (nghĩ là 12 triệu) thì máy chủ hiểu là 12 đồng và lọc mất sạch 100% công việc.",Medium,Job
+Bug,"[BUG][TC_JOB_052] Kiểm tra F12 thiếu nút lọc cho loại hình 'Thực tập', 'Freelance' và kinh nghiệm 'Không yêu cầu', 'Trên 5 năm'","TC ID: TC_JOB_052
+Scenario ID: TS_JOB_002
+Module: Job
+Role: Ứng viên
+Loại (GUI/Function): GUI
+Người thực hiện: HUỲNH MINH KHÔI
+Kết quả (Status): Fail
+Defect ID: BUG-JOB-007
+
+--- Pre-conditions ---
+Đã đăng nhập. Kiểm tra bảng jn_jobs trong Database thấy có tin ID=23 (Type='Freelance'), ID=24 (Type='Thực tập', Exp='Không yêu cầu'), ID=20 (Exp='Trên 5 năm').
+
+--- Test Steps ---
+1. Mở trang /Job/Index và quan sát cột Bộ lọc bên trái (hoặc soi F12 dòng 223 và 239 file Job/Index.cshtml).
+2. Tìm nút lọc loại công việc 'Thực tập', 'Freelance' và kinh nghiệm 'Không yêu cầu', 'Dưới 1 năm', 'Trên 5 năm'.
+
+--- Test Data ---
+Các giá trị có thật trong bảng jn_jobs và trang Đăng tin CreateJob
+
+--- Expected Result ---
+Cột Bộ lọc bên trái phải hiển thị đầy đủ các lựa chọn Kinh nghiệm và Loại công việc khớp với danh mục lúc Nhà tuyển dụng đăng tin.
+
+--- Actual Result ---
+Không đạt (Fail): Soi F12 (Job/Index.cshtml dòng 223 & 239) thấy mảng lựa chọn bị viết thiếu: mục Loại công việc chỉ có 3 nút ('Toàn thời gian', 'Bán thời gian', 'Remote') mà thiếu hẳn 'Thực tập' và 'Freelance'; mục Kinh nghiệm thiếu hẳn 'Không yêu cầu', 'Dưới 1 năm' và 'Trên 5 năm'.",Medium,Job
+Bug,[BUG][TC_JOB_053] Kiểm tra hiển thị nhãn nổi bật (BadgeType) và số ngày còn lại ('Còn X ngày') trên thẻ việc làm,"TC ID: TC_JOB_053
+Scenario ID: TS_JOB_001
+Module: Job
+Role: Ứng viên
+Loại (GUI/Function): GUI
+Người thực hiện: HUỲNH MINH KHÔI
+Kết quả (Status): Fail
+Defect ID: BUG-JOB-013
+
+--- Pre-conditions ---
+Đã đăng nhập. Xem danh sách thẻ việc làm trên /Job/Index và /Job/SavedJobs (trong Database có các cột badge_type = 'top', 'urgent', 'verified' và expired_at).
+
+--- Test Steps ---
+1. Quan sát thông tin trên từng khung thẻ việc làm (.job-card).
+2. Kiểm tra nhãn màu bên dưới tên công việc và dòng chữ đỏ 'Còn X ngày' ở góc phải.
+
+--- Test Data ---
+Các bài đăng trong bảng jn_jobs (ví dụ ID=1..24 có expired_at = null)
+
+--- Expected Result ---
+Hiển thị đúng nhãn nổi bật nếu có, và tính số ngày còn lại dựa theo Hạn nộp hồ sơ (Deadline) hoặc ngày hết hạn hợp lý.
+
+--- Actual Result ---
+Không đạt (Fail): Trên giao diện (Job/Index.cshtml dòng 317), công thức tính 'Còn X ngày' chỉ lấy từ cột expired_at (nếu expired_at = null thì gán cứng bằng 0). Vì toàn bộ 18 tin mẫu đang mở trong bảng jn_jobs đều có expired_at = null, nên tất cả các tin này đều hiện dòng chữ đỏ 'Còn 0 ngày' dù vẫn đang mở tuyển!",Low,Job
+Bug,[BUG][TC_JOB_054] Kiểm tra F12 hiển thị ảnh Logo công ty khi bài đăng trong Database có company_logo = null,"TC ID: TC_JOB_054
+Scenario ID: TS_JOB_004
+Module: Job
+Role: Ứng viên
+Loại (GUI/Function): GUI
+Người thực hiện: HUỲNH MINH KHÔI
+Kết quả (Status): Fail
+Defect ID: BUG-JOB-014
+
+--- Pre-conditions ---
+Đã đăng nhập. Trong bảng jn_jobs, các tin mới do Nhà tuyển dụng đăng như ID=23 ('Lập trình viên') và ID=24 ('Coder') có cột company_logo = null (trống).
+
+--- Test Steps ---
+1. Quan sát ảnh Logo của tin ID=23 trên trang danh sách /Job/Index.
+2. Bấm vào xem trang chi tiết /Job/Details/23 và trang nộp đơn /Job/Apply/23, bật F12 soi thẻ <img> Logo.
+
+--- Test Data ---
+jobId = 23 (company_logo = null trong bảng jn_jobs)
+
+--- Expected Result ---
+Cả 3 trang (Danh sách, Chi tiết, Nộp đơn) đều phải tự động hiển thị ảnh đại diện chữ cái công ty (ui-avatars.com) khi công ty chưa có Logo, không bị hiện biểu tượng ảnh vỡ.
+
+--- Actual Result ---
+Không đạt (Fail): Trang danh sách /Job/Index và /Job/SavedJobs có kiểm tra nếu thiếu logo thì tự tạo ảnh chữ cái từ ui-avatars.com rất đẹp; NHƯNG ở trang Chi tiết (Details.cshtml dòng 100, 231) và trang Nộp đơn (Apply.cshtml dòng 38) lại gắn thẳng src='@Model.CompanyLogo' không có ảnh dự phòng, làm hiện biểu tượng ảnh bị vỡ khi company_logo = null.",Low,Job
+Bug,[BUG][TC_JOB_055] Kiểm tra trang Công việc đã lưu (/Job/SavedJobs) vẫn hiển thị cả tin đang Chờ duyệt (Pending) hoặc đã hết hạn,"TC ID: TC_JOB_055
+Scenario ID: TS_JOB_009
+Module: Job
+Role: Ứng viên
+Loại (GUI/Function): Function
+Người thực hiện: HUỲNH MINH KHÔI
+Kết quả (Status): Fail
+Defect ID: BUG-JOB-005
+
+--- Pre-conditions ---
+Đã đăng nhập tài khoản Ứng viên (839dcfde-...). Trong bảng jn_saved_jobs, tài khoản này đã lưu tin ID=30 (hiện đang có Status='Pending'), ID=32 và ID=33 (đã hết hạn từ tháng 9/2026).
+
+--- Test Steps ---
+1. Mở trang Công việc đã lưu (/Job/SavedJobs).
+2. Quan sát các thẻ công việc ID=30, ID=32, ID=33 và thử bấm nút 'Xem chi tiết' trên tin ID=30.
+
+--- Test Data ---
+Bảng jn_saved_jobs có job_id = 30 (Pending), 32 & 33 (Expired)
+
+--- Expected Result ---
+Trang Công việc đã lưu cần gắn nhãn báo rõ 'Tin đã hết hạn / Ngừng nhận hồ sơ' hoặc ẩn các tin không còn ở trạng thái Đã duyệt để ứng viên không bấm vào bị lỗi.
+
+--- Actual Result ---
+Không đạt (Fail): Hàm SavedJobs trong JobController (dòng 332) lấy toàn bộ công việc từ bảng jn_jobs mà không kiểm tra trạng thái Status hay ngày hết hạn. Hệ quả là tin ID=30 (đang Pending) vẫn hiện nút màu cam 'Xem chi tiết', nhưng khi ứng viên bấm vào thì hàm Details chặn tin Pending và đẩy bật ngược về trang tìm việc mà không có thông báo nào.",Medium,Job
+Bug,[BUG][TC_CRS_003] Lọc khóa học theo khoảng Mức giá ($) và kiểm tra xung đột đơn vị tiền USD vs VNĐ trong Database,"TC ID: TC_CRS_003
+Scenario ID: TS_CRS_001
+Module: Course
+Role: Ứng viên
+Loại (GUI/Function): Function
+Người thực hiện: HUỲNH MINH KHÔI
+Kết quả (Status): Fail
+Defect ID: BUG-CRS-001
+
+--- Pre-conditions ---
+Đã đăng nhập. Đang ở trang /Course/Index. Trên giao diện cột trái ghi 'MỨC GIÁ ($)'. Trong bảng jn_courses có 14 khóa học lưu giá theo USD ('200' đến '800') và 1 khóa học ID=16 ('Lập trình C++') do Nhà tuyển dụng tạo lưu giá theo VNĐ ('5000000').
+
+--- Test Steps ---
+1. Thử lọc theo giá VNĐ: Nhập Từ 2000000 Đến 5000000 rồi bấm 'Áp dụng lọc'.
+2. Thử lọc theo giá USD: Nhập Từ 200 Đến 500 rồi bấm 'Áp dụng lọc'.
+
+--- Test Data ---
+Lần 1: minPrice = 2000000, maxPrice = 5000000
+Lần 2: minPrice = 200, maxPrice = 500
+
+--- Expected Result ---
+Hệ thống phải thống nhất chung một đơn vị tiền tệ (hoặc tự quy đổi giữa USD và VNĐ) để không làm mất khóa học khi người dùng lọc theo học phí.
+
+--- Actual Result ---
+Không đạt (Fail): Do trang Tạo khóa học của Nhà tuyển dụng (/Employer/CreateCourse) yêu cầu nhập 'Học phí (VNĐ)' (lưu 5000000), trong khi trang Khóa học của Ứng viên lại lọc theo 'MỨC GIÁ ($)' (lưu 200..800) và không quy đổi ngoại tệ. Khi lọc 2-5 triệu VNĐ thì chỉ ra đúng 1 khóa ID=16 (mất sạch 14 khóa USD); còn khi lọc 200-500$ thì mất khóa VNĐ; ngoài ra nếu giá có chữ '2.500.000 đ' hoặc 'Miễn phí' thì hàm đọc số (int.TryParse) sẽ loại bỏ luôn khóa học đó.",High,Course
+Bug,[BUG][TC_CRS_014] Khách chưa đăng nhập bấm vào menu 'Khóa Học' (/Course/Index) hoặc xem chi tiết (/Course/Detail/1),"TC ID: TC_CRS_014
+Scenario ID: TS_CRS_005
+Module: Course
+Role: Khách (Chưa đăng nhập)
+Loại (GUI/Function): Function
+Người thực hiện: HUỲNH MINH KHÔI
+Kết quả (Status): Fail
+Defect ID: BUG-CRS-002
+
+--- Pre-conditions ---
+Người dùng chưa đăng nhập (trạng thái Khách vãng lai).
+
+--- Test Steps ---
+1. Từ Trang chủ, bấm vào mục 'Khóa Học' trên thanh menu (hoặc mở /Course/Index).
+2. Mở thử đường dẫn /Course/Detail/1.
+
+--- Test Data ---
+Chưa đăng nhập
+
+--- Expected Result ---
+Khách chưa đăng nhập vẫn xem được danh sách các khóa học đào tạo và thông tin chi tiết khóa học một cách công khai.
+
+--- Actual Result ---
+Không đạt (Fail): Lập trình viên đặt lệnh bắt buộc đăng nhập ([Authorize]) ở ngay đầu file CourseController.cs (dòng 11), nên khách chưa đăng nhập bấm vào menu 'Khóa Học' là bị đẩy thẳng sang trang Đăng nhập (/Auth/Login).",Medium,Course
+Bug,"[BUG][TC_CRS_015] Kiểm tra F12 chức năng lọc theo 'THỜI GIAN HỌC' (6 tháng / 1 năm), 'CÁCH HỌC' (ONLINE / OFFLINE) và 'Sắp xếp' trên /Course/Index","TC ID: TC_CRS_015
+Scenario ID: TS_CRS_004
+Module: Course
+Role: Ứng viên
+Loại (GUI/Function): Function
+Người thực hiện: HUỲNH MINH KHÔI
+Kết quả (Status): Fail
+Defect ID: BUG-CRS-003
+
+--- Pre-conditions ---
+Đã đăng nhập. Đang ở trang /Course/Index. Bật F12 tab Elements soi cột Bộ lọc bên trái (dòng 108-123) và hộp chọn Sắp xếp (dòng 144-147 file Course/Index.cshtml).
+
+--- Test Steps ---
+1. Tích chọn ô '6 tháng' ở mục THỜI GIAN HỌC.
+2. Bấm vào nhãn 'ONLINE' hoặc 'OFFLINE' ở mục CÁCH HỌC.
+3. Chọn 'Giá thấp nhất' ở hộp Sắp xếp rồi bấm nút 'Áp dụng lọc'.
+
+--- Test Data ---
+duration = '6 tháng', format = 'Online', sort = 'Giá thấp nhất'
+
+--- Expected Result ---
+Hệ thống gửi các lựa chọn Thời gian học, Cách học và Thứ tự sắp xếp lên máy chủ và lọc đúng các khóa học tương ứng trong bảng jn_courses.
+
+--- Actual Result ---
+Không đạt (Fail): Soi F12 (Course/Index.cshtml dòng 108-147) thấy: (1) Hai ô checkbox '6 tháng' và '1 năm' không hề có thuộc tính name='...' nên khi bấm lọc trình duyệt không gửi dữ liệu đi; (2) Hai nút 'ONLINE' và 'OFFLINE' chỉ là thẻ <span> tô màu tĩnh không bấm chọn được; (3) Hộp chọn 'Sắp xếp' không có thuộc tính name và không có sự kiện gửi form. Toàn bộ 3 bộ lọc này chỉ là hình vẽ giao diện tĩnh, hoàn toàn không lọc được dữ liệu!",Medium,Course
+Bug,[BUG][TC_CRS_016] Kiểm tra khi người dùng gõ số trang âm trên trang Khóa học (/Course/Index?page=-3),"TC ID: TC_CRS_016
+Scenario ID: TS_CRS_004
+Module: Course
+Role: Ứng viên
+Loại (GUI/Function): Function
+Người thực hiện: HUỲNH MINH KHÔI
+Kết quả (Status): Fail
+Defect ID: BUG-CRS-004
+
+--- Pre-conditions ---
+Đã đăng nhập. Đang ở trang /Course/Index.
+
+--- Test Steps ---
+1. Gõ trên thanh địa chỉ trình duyệt: http://localhost:5081/Course/Index?page=-3.
+2. Nhấn Enter và quan sát thanh phân trang.
+
+--- Test Data ---
+page = -3
+
+--- Expected Result ---
+Hệ thống tự động đưa số trang âm về lại Trang 1 và tô màu cam ở nút trang số 1.
+
+--- Actual Result ---
+Không đạt (Fail): Trong file CourseController.cs (dòng 81-84) không kiểm tra nếu page < 1 thì gán về 1, dẫn đến giữ nguyên trang hiện tại là -3 và không có nút trang nào được tô sáng.",Low,Course
+Bug,[BUG][TC_CRS_017] Kiểm tra F12 số 'Lượt truy cập' hiển thị trên trang Chi tiết khóa học (/Course/Detail/{id}) so với cột click_count trong Database,"TC ID: TC_CRS_017
+Scenario ID: TS_CRS_004
+Module: Course
+Role: Ứng viên
+Loại (GUI/Function): GUI
+Người thực hiện: HUỲNH MINH KHÔI
+Kết quả (Status): Fail
+Defect ID: BUG-CRS-005
+
+--- Pre-conditions ---
+Đã đăng nhập. Kiểm tra bảng jn_courses thấy cột click_count của khóa ID=1 là 0, khóa ID=2 là 1, khóa ID=16 là 1.
+
+--- Test Steps ---
+1. Mở trang /Course/Detail/1 và /Course/Detail/16.
+2. Quan sát mục 'LƯỢT TRUY CẬP' trên giao diện và bật F12 soi dòng 235 file Course/Detail.cshtml.
+
+--- Test Data ---
+click_count trong bảng jn_courses = 0 hoặc 1
+
+--- Expected Result ---
+Mục 'Lượt truy cập' phải hiển thị đúng con số thực tế đang lưu trong cột click_count của khóa học đó trong Database (và tăng lên khi có người bấm xem).
+
+--- Actual Result ---
+Không đạt (Fail): Soi F12 mã nguồn (Course/Detail.cshtml dòng 235) thấy lập trình viên viết cứng dòng chữ cố định '1,204 lượt xem' cho TẤT CẢ mọi khóa học, chứ không lấy dữ liệu từ cột click_count trong bảng jn_courses.",Medium,Course
+Bug,"[BUG][TC_CRS_018] Kiểm tra F12 các nút 'Chia sẻ', 'Báo cáo khóa học này' và 'Xem chi tiết trung tâm' trên trang Chi tiết khóa học","TC ID: TC_CRS_018
+Scenario ID: TS_CRS_004
+Module: Course
+Role: Ứng viên
+Loại (GUI/Function): GUI
+Người thực hiện: HUỲNH MINH KHÔI
+Kết quả (Status): Fail
+Defect ID: BUG-CRS-003
+
+--- Pre-conditions ---
+Đã đăng nhập. Đang mở trang /Course/Detail/1. Bật F12 soi mã HTML các nút phụ ở cột bên phải (dòng 309, 313, 333 file Course/Detail.cshtml).
+
+--- Test Steps ---
+1. Bấm vào nút 'Chia sẻ'.
+2. Bấm vào dòng 'Báo cáo khóa học này'.
+3. Bấm vào nút 'Xem chi tiết trung tâm'.
+
+--- Test Data ---
+Các nút phụ ở cột phải trang /Course/Detail/1
+
+--- Expected Result ---
+Các nút thực hiện sao chép đường dẫn khóa học, mở khung báo cáo hoặc chuyển tới trang giới thiệu trung tâm đào tạo.
+
+--- Actual Result ---
+Không đạt (Fail): Soi F12 thấy cả 3 nút này đều chỉ là thẻ HTML tĩnh (<button> không có sự kiện onclick và thẻ <a href='#'>), bấm vào hoàn toàn không có phản hồi gì.",Low,Course
+Bug,[BUG][TC_CRS_019] Kiểm tra đường link Xem chi tiết khóa học (biểu tượng con mắt) từ trang Quản lý khóa học của Nhà tuyển dụng (/Employer/MyCourses),"TC ID: TC_CRS_019
+Scenario ID: TS_CRS_005
+Module: Course
+Role: Nhà tuyển dụng
+Loại (GUI/Function): Function
+Người thực hiện: HUỲNH MINH KHÔI
+Kết quả (Status): Fail
+Defect ID: BUG-CRS-006
+
+--- Pre-conditions ---
+Đã đăng nhập tài khoản Nhà tuyển dụng có tạo khóa học (ví dụ khóa ID=16 'Lập trình C++'). Đang ở trang /Employer/MyCourses.
+
+--- Test Steps ---
+1. Tại bảng danh sách khóa học trên trang /Employer/MyCourses, bấm F12 soi nút biểu tượng con mắt (Xem chi tiết - dòng 75 file MyCourses.cshtml).
+2. Bấm vào biểu tượng con mắt đó.
+
+--- Test Data ---
+Đường dẫn trên trang MyCourses: /Course/Details/16
+
+--- Expected Result ---
+Trình duyệt mở đúng trang chi tiết khóa học '/Course/Detail/16' bên phân hệ Course.
+
+--- Actual Result ---
+Không đạt (Fail): Trong file Employer/MyCourses.cshtml (dòng 75), lập trình viên gõ đường dẫn là '/Course/Details/16' (thừa chữ 's' ở cuối chữ Detail), trong khi hàm bên CourseController tên là 'Detail' (không có 's'). Do đó khi bấm vào con mắt sẽ bị văng ra lỗi 404 Không tìm thấy trang.",Medium,Course
+Bug,[BUG][TC_CRS_020] Kiểm tra F12 trạng thái mặc định của ô checkbox '1 năm' trên trang danh sách Khóa học (/Course/Index),"TC ID: TC_CRS_020
+Scenario ID: TS_CRS_004
+Module: Course
+Role: Ứng viên
+Loại (GUI/Function): GUI
+Người thực hiện: HUỲNH MINH KHÔI
+Kết quả (Status): Fail
+Defect ID: BUG-CRS-003
+
+--- Pre-conditions ---
+Đã đăng nhập. Vừa mới mở trang /Course/Index lần đầu tiên (chưa tích chọn bất kỳ bộ lọc nào).
+
+--- Test Steps ---
+1. Quan sát mục 'THỜI GIAN HỌC' ở cột bộ lọc bên trái.
+2. Bật F12 soi thẻ <input type='checkbox'> của dòng '1 năm' (dòng 114 file Course/Index.cshtml).
+
+--- Test Data ---
+Mở mới trang /Course/Index
+
+--- Expected Result ---
+Khi người dùng chưa chọn bộ lọc nào, tất cả các ô checkbox Thời gian học ('6 tháng', '1 năm') đều phải để trống (chưa tích chọn).
+
+--- Actual Result ---
+Không đạt (Fail): Soi F12 (Course/Index.cshtml dòng 114) thấy thẻ <input class='form-check-input' type='checkbox' checked> của mục '1 năm' bị viết cứng chữ 'checked' trong HTML, làm ô '1 năm' lúc nào cũng tự động bị đánh dấu tích sẵn gây hiểu nhầm cho người dùng.",Low,Course
+Bug,[BUG][TC_CRS_021] Kiểm tra F12 hiển thị ký hiệu tiền tệ ($) phía trước học phí trên trang Khóa học (Lỗi hiển thị $5000000 cho khóa VNĐ),"TC ID: TC_CRS_021
+Scenario ID: TS_CRS_004
+Module: Course
+Role: Ứng viên
+Loại (GUI/Function): GUI
+Người thực hiện: HUỲNH MINH KHÔI
+Kết quả (Status): Fail
+Defect ID: BUG-CRS-001
+
+--- Pre-conditions ---
+Đã đăng nhập. Trong bảng jn_courses có khóa học ID=16 ('Lập trình C++') có cột price = '5000000' (5 triệu VNĐ do Nhà tuyển dụng nhập ở trang CreateCourse).
+
+--- Test Steps ---
+1. Mở trang /Course/Index hoặc /Course/Detail/16.
+2. Quan sát dòng hiển thị mức học phí của khóa 'Lập trình C++' và bật F12 soi dòng 186 file Course/Index.cshtml (hoặc dòng 219 file Detail.cshtml).
+
+--- Test Data ---
+Course ID = 16 (price = '5000000')
+
+--- Expected Result ---
+Hiển thị đúng định dạng tiền có dấu phân cách hàng nghìn và đúng đơn vị tiền tệ (5.000.000 VNĐ hoặc $200).
+
+--- Actual Result ---
+Không đạt (Fail): Soi F12 thấy giao diện viết cứng ký hiệu Đô la '$@course.Price' ở ngay trước giá tiền và không định dạng dấu phẩy phân cách. Hệ quả là khóa học ID=16 có học phí 5 triệu VNĐ bị hiển thị thành '$5000000' (5 triệu Đô la Mỹ ~ 125 tỷ đồng!).",Medium,Course
+Bug,"[BUG][TC_CRS_022] Tìm kiếm khóa học theo tên kỹ năng trong cột Tags (theo đúng dòng gợi ý 'Nhập tên khóa học, kỹ năng...')","TC ID: TC_CRS_022
+Scenario ID: TS_CRS_001
+Module: Course
+Role: Ứng viên
+Loại (GUI/Function): Function
+Người thực hiện: HUỲNH MINH KHÔI
+Kết quả (Status): Fail
+Defect ID: BUG-CRS-007
+
+--- Pre-conditions ---
+Đã đăng nhập. Trên trang /Course/Index, ô tìm kiếm hiển thị chữ gợi ý (placeholder): 'Nhập tên khóa học, kỹ năng...'. Các thẻ khóa học bên dưới có hiển thị các nhãn kỹ năng (Tags).
+
+--- Test Steps ---
+1. Nhập tên một kỹ năng nằm trong cột Tags (nhưng không nằm trong tiêu đề khóa học) vào ô tìm kiếm trên /Course/Index.
+2. Bấm nút '🔍 Tìm Kiếm'.
+
+--- Test Data ---
+Tìm theo kỹ năng trong cột tags của bảng jn_courses
+
+--- Expected Result ---
+Hệ thống tìm kiếm cả trong cột Tags của bảng jn_courses đúng như lời gợi ý 'Nhập tên khóa học, kỹ năng...' trên ô tìm kiếm.
+
+--- Actual Result ---
+Không đạt (Fail): Kiểm tra mã nguồn CourseController.cs (dòng 30-36) thấy lệnh tìm kiếm chỉ kiểm tra Tên khóa học (c.Title) và Tên trung tâm (c.ProviderName), hoàn toàn bỏ qua cột kỹ năng (c.Tags).",Medium,Course
+Bug,[BUG][TC_CRS_023] Kiểm tra F12 giao diện trang /Course/Index khi tìm kiếm ra 0 khóa học (Thiếu khung thông báo danh sách trống),"TC ID: TC_CRS_023
+Scenario ID: TS_CRS_004
+Module: Course
+Role: Ứng viên
+Loại (GUI/Function): GUI
+Người thực hiện: HUỲNH MINH KHÔI
+Kết quả (Status): Fail
+Defect ID: BUG-CRS-008
+
+--- Pre-conditions ---
+Đã đăng nhập. Đang ở trang /Course/Index.
+
+--- Test Steps ---
+1. Nhập từ khóa không tồn tại 'xyz999' và bấm '🔍 Tìm Kiếm' (ra 0 khóa học).
+2. Quan sát khoảng trống bên dưới dòng 'Hiển thị 0 khóa học phù hợp' và đối chiếu F12 với trang Tìm việc (/Job/Index).
+
+--- Test Data ---
+keyword = 'xyz999' (TotalCourses = 0)
+
+--- Expected Result ---
+Khi không tìm thấy khóa học nào, giữa màn hình phải hiển thị biểu tượng kính lúp và dòng chữ thông báo 'Không tìm thấy khóa học nào phù hợp với bộ lọc.' (giống trang Tìm việc).
+
+--- Actual Result ---
+Không đạt (Fail): Soi F12 file Course/Index.cshtml (dòng 151-207) thấy lập trình viên quên viết khối kiểm tra '@if (!Model.Any())', nên khi có 0 khóa học thì toàn bộ phần thân trang bị bỏ trắng trơn, không có biểu tượng hay câu thông báo nào.",Low,Course
+Bug,[BUG][TC_CRS_025] Kiểm tra F12 tự động tạo ảnh Logo trung tâm (ui-avatars.com) trên trang Chi tiết khóa học khi provider_logo = null,"TC ID: TC_CRS_025
+Scenario ID: TS_CRS_002
+Module: Course
+Role: Ứng viên
+Loại (GUI/Function): GUI
+Người thực hiện: HUỲNH MINH KHÔI
+Kết quả (Status): Fail
+Defect ID: BUG-CRS-008
+
+--- Pre-conditions ---
+Đã đăng nhập. Trong bảng jn_courses, khóa học có cột provider_logo bị trống (null).
+
+--- Test Steps ---
+1. Mở trang chi tiết khóa học /Course/Detail/{id} và trang /Course/Index.
+2. Bật F12 soi đường dẫn src của thẻ <img> Logo trung tâm đào tạo.
+
+--- Test Data ---
+Khóa học có provider_logo = null
+
+--- Expected Result ---
+Khi khóa học chưa có ảnh logo riêng, giao diện tự động tạo ảnh chữ cái đại diện từ dịch vụ ui-avatars.com để không bị lỗi ảnh vỡ.
+
+--- Actual Result ---
+Không đạt (Fail): Tại trang chi tiết Course/Detail.cshtml (dòng 8-10) thì có tạo ảnh tự động ui-avatars.com rất tốt, NHƯNG tại trang danh sách Course/Index.cshtml (dòng 156) và Course/SavedCourses.cshtml (dòng 84) lại gắn thẳng src='@course.ProviderLogo' không có ảnh dự phòng, nên nếu khóa học mới tạo không nhập link Logo thì ở trang danh sách sẽ bị hiện icon ảnh vỡ.",Low,Course
+Bug,[BUG][TC_CHAT_012] Kiểm tra F12 bấm vào biểu tượng Quả chuông trên thanh Header để mở xem thông báo tin nhắn mới,"TC ID: TC_CHAT_012
+Scenario ID: TS_CHAT_003
+Module: Chat
+Role: Ứng viên / Nhà tuyển dụng
+Loại (GUI/Function): GUI
+Người thực hiện: HUỲNH MINH KHÔI
+Kết quả (Status): Fail
+Defect ID: BUG-CHAT-001
+
+--- Pre-conditions ---
+Đã đăng nhập tài khoản Ứng viên đang có thông báo tin nhắn mới chưa đọc. Quan sát biểu tượng Quả chuông ở góc phải thanh menu Header.
+
+--- Test Steps ---
+1. Bật F12 soi biểu tượng Quả chuông (<i class='bi bi-bell'>) trên thanh Header (_HeaderCandidate.cshtml dòng 54).
+2. Bấm chuột vào biểu tượng Quả chuông.
+
+--- Test Data ---
+Biểu tượng Quả chuông trên thanh Header
+
+--- Expected Result ---
+Biểu tượng Quả chuông phải hiển thị con số thông báo chưa đọc màu đỏ và khi bấm vào phải mở danh sách thông báo hoặc chuyển sang trang /Notification/Index.
+
+--- Actual Result ---
+Không đạt (Fail): Soi F12 (_HeaderCandidate.cshtml dòng 54) thấy biểu tượng Quả chuông chỉ là một thẻ hình vẽ tĩnh <i class='bi bi-bell'>, không được bọc trong thẻ liên kết <a> và không có số đếm thông báo chưa đọc, nên bấm vào hoàn toàn không có phản hồi gì.",Medium,Chat
+Bug,[BUG][TC_CHAT_014] Kiểm tra tự động cập nhật tin nhắn sau 5 giây (F12 GetMessages): Lệch múi giờ 7 tiếng và không cập nhật cột đã đọc (is_read),"TC ID: TC_CHAT_014
+Scenario ID: TS_CHAT_004
+Module: Chat
+Role: Ứng viên / Nhà tuyển dụng
+Loại (GUI/Function): Function
+Người thực hiện: HUỲNH MINH KHÔI
+Kết quả (Status): Fail
+Defect ID: BUG-CHAT-002
+
+--- Pre-conditions ---
+Mở phòng chat /Chat/Detail/7. Kiểm tra bảng jn_messages trên Database và đối chiếu dòng 64 file Chat/Detail.cshtml với dòng 241 file ChatController.cs.
+
+--- Test Steps ---
+1. Xem giờ gửi tin nhắn khi vừa mở trang /Chat/Detail/7 (dùng .ToLocalTime() giờ Việt Nam).
+2. Khi có tin nhắn mới, chờ 5 giây để hàm F12 fetch('/Chat/GetMessages') tự tải lại khung chat.
+3. Kiểm tra cột is_read của tất cả 6 tin nhắn trong bảng jn_messages.
+
+--- Test Data ---
+Bảng jn_messages (6 dòng: id = 2..7)
+
+--- Expected Result ---
+Sau 5 giây khung chat tự tải tin mới phải giữ đúng giờ Việt Nam (UTC+7), và các tin nhắn đối phương đã mở xem phải được cập nhật cột is_read = true trong bảng jn_messages.
+
+--- Actual Result ---
+Không đạt (Fail): Phát hiện 2 lỗi thực tế: (1) Toàn bộ 6/6 tin nhắn trong bảng jn_messages trên Database đều có is_read = false vì trong ChatController không có bất kỳ câu lệnh nào cập nhật is_read = true khi người nhận mở xem; (2) Lúc mới mở trang thì giờ tin nhắn cộng +7 tiếng (ToLocalTime), nhưng hàm GetMessages chạy mỗi 5 giây (ChatController.cs dòng 241) lại quên gọi .ToLocalTime() nên khi khung chat tự làm mới thì giờ tin nhắn bị nhảy lùi mất 7 tiếng (về giờ quốc tế UTC)!",Medium,Chat
+Bug,[BUG][TC_CHAT_015] Kiểm tra F12 hiển thị ảnh đại diện mặc định trên đầu phòng chat khi đối phương chưa có Logo/Avatar,"TC ID: TC_CHAT_015
+Scenario ID: TS_CHAT_004
+Module: Chat
+Role: Ứng viên / Nhà tuyển dụng
+Loại (GUI/Function): GUI
+Người thực hiện: HUỲNH MINH KHÔI
+Kết quả (Status): Fail
+Defect ID: BUG-UI-001
+
+--- Pre-conditions ---
+Đã đăng nhập. Mở phòng chat /Chat/Detail/5 hoặc /Chat/Detail/7 với đối phương chưa tải ảnh đại diện (AvatarUrl = null hoặc LogoUrl = null).
+
+--- Test Steps ---
+1. Mở phòng chat /Chat/Detail/7 và bật F12 tab Elements & Network.
+2. Quan sát ảnh tròn bên cạnh tên đối phương ở thanh tiêu đề phòng chat (dòng 49 file Chat/Detail.cshtml).
+
+--- Test Data ---
+Đường dẫn ảnh dự phòng: '/images/default-avatar.png'
+
+--- Expected Result ---
+Hiển thị hình ảnh đại diện mặc định rõ nét, trong F12 tab Network không bị báo lỗi đỏ 404.
+
+--- Actual Result ---
+Không đạt (Fail): Trong code (ChatController.cs dòng 82, 89 và Chat/Detail.cshtml dòng 49) trỏ đường dẫn ảnh mặc định tới '/images/default-avatar.png', nhưng kiểm tra thư mục wwwroot của dự án thì hoàn toàn không có thư mục 'images' và không có file ảnh này! Hệ quả là F12 Network báo lỗi đỏ 404 Not Found và trên giao diện hiện biểu tượng ảnh bị vỡ.",Low,Chat
+Bug,[BUG][TC_CHAT_020] Kiểm tra F12 thiếu mục 'Tin nhắn / Chat' trên thanh menu điều hướng chính (Header Ứng viên & Sidebar Nhà tuyển dụng),"TC ID: TC_CHAT_020
+Scenario ID: TS_CHAT_003
+Module: Chat
+Role: Ứng viên / Nhà tuyển dụng
+Loại (GUI/Function): GUI
+Người thực hiện: HUỲNH MINH KHÔI
+Kết quả (Status): Fail
+Defect ID: BUG-CHAT-001
+
+--- Pre-conditions ---
+Đã đăng nhập tài khoản Ứng viên hoặc Nhà tuyển dụng. Quan sát thanh menu Header phía trên cùng (_HeaderCandidate.cshtml) và menu cột trái của Nhà tuyển dụng (_EmployerSidebar.cshtml).
+
+--- Test Steps ---
+1. Quan sát tất cả các mục trên thanh menu Header màu xanh đậm của Ứng viên.
+2. Tìm nút hoặc đường dẫn để mở trang danh sách tin nhắn (/Chat/Index).
+
+--- Test Data ---
+Thanh menu điều hướng _HeaderCandidate.cshtml & _EmployerSidebar.cshtml
+
+--- Expected Result ---
+Trên thanh menu chính phải có mục 'Tin nhắn' (hoặc biểu tượng Chat dẫn tới /Chat/Index) để người dùng dễ dàng mở lại các cuộc trò chuyện bất cứ lúc nào.
+
+--- Actual Result ---
+Không đạt (Fail): Soi F12 cả thanh Header của Ứng viên lẫn thanh Sidebar của Nhà tuyển dụng đều hoàn toàn KHÔNG có mục 'Tin nhắn' (/Chat/Index)! Người dùng muốn vào trang danh sách Chat phải tự gõ tay '/Chat' lên thanh địa chỉ hoặc phải đi vòng qua trang Đơn ứng tuyển / Thông báo.",Medium,Chat
+Bug,[BUG][TC_NOTI_003] Kiểm tra tự động đánh dấu thông báo 'Đã đọc' (is_read = true) khi mở xem hoặc bấm vào thông báo,"TC ID: TC_NOTI_003
+Scenario ID: TS_NOTI_001
+Module: Notification
+Role: Ứng viên / Nhà tuyển dụng
+Loại (GUI/Function): Function
+Người thực hiện: HUỲNH MINH KHÔI
+Kết quả (Status): Fail
+Defect ID: BUG-CHAT-001
+
+--- Pre-conditions ---
+Đã đăng nhập. Trong bảng jn_notifications có 73/77 dòng đang ở trạng thái chưa đọc (is_read = false, khung màu cam nhạt).
+
+--- Test Steps ---
+1. Mở trang /Notification/Index.
+2. Bấm vào nút 'Xem chi tiết →' trên một thông báo chưa đọc (hoặc tìm nút 'Đánh dấu đã đọc').
+3. Quay lại trang /Notification/Index và kiểm tra cột is_read trong bảng jn_notifications.
+
+--- Test Data ---
+Các thông báo có is_read = false trong bảng jn_notifications
+
+--- Expected Result ---
+Khi người dùng bấm vào xem thông báo (hoặc bấm nút Đánh dấu đã đọc), hệ thống phải cập nhật cột is_read = true trong bảng jn_notifications và bỏ màu nền cam chưa đọc.
+
+--- Actual Result ---
+Không đạt (Fail): Kiểm tra file NotificationController.cs (chỉ có 44 dòng code) thấy toàn bộ Controller chỉ có duy nhất 1 hàm xem danh sách Index(), hoàn toàn chưa viết hàm đánh dấu đã đọc (MarkAsRead). Vì vậy cả 71 thông báo thật sinh ra trong bảng jn_notifications mãi mãi bị kẹt ở trạng thái chưa đọc (is_read = false).",High,Notification
+Bug,"[BUG][TC_NOTI_004] Kiểm tra F12 hộp chọn Sắp xếp / Lọc ('Mới nhất', 'Cũ nhất', 'Chưa đọc') trên trang Thông báo (/Notification/Index)","TC ID: TC_NOTI_004
+Scenario ID: TS_NOTI_002
+Module: Notification
+Role: Ứng viên / Nhà tuyển dụng
+Loại (GUI/Function): GUI
+Người thực hiện: HUỲNH MINH KHÔI
+Kết quả (Status): Fail
+Defect ID: BUG-NOTI-001
+
+--- Pre-conditions ---
+Đã đăng nhập. Đang mở trang /Notification/Index. Quan sát góc phải phía trên danh sách có hộp chọn 'Sắp xếp: Mới nhất / Cũ nhất / Chưa đọc'.
+
+--- Test Steps ---
+1. Bật F12 soi thẻ <select> Sắp xếp (dòng 95-99 file Notification/Index.cshtml).
+2. Đổi lựa chọn từ 'Mới nhất' sang 'Cũ nhất' hoặc 'Chưa đọc'.
+
+--- Test Data ---
+Chọn 'Cũ nhất' hoặc 'Chưa đọc'
+
+--- Expected Result ---
+Danh sách thông báo bên dưới tự động đảo thứ tự cũ nhất lên đầu hoặc chỉ lọc riêng các thông báo chưa đọc.
+
+--- Actual Result ---
+Không đạt (Fail): Soi F12 (Notification/Index.cshtml dòng 95-99) thấy thẻ <select> không có thuộc tính name, không nằm trong thẻ <form> và không gắn bất kỳ hàm JavaScript (onchange) nào! Người dùng chọn 'Cũ nhất' hay 'Chưa đọc' thì danh sách bên dưới vẫn đứng yên không có tác dụng gì.",Low,Notification
+Bug,[BUG][TC_NOTI_005] Kiểm tra F12 định dạng ngày giờ hiển thị trên từng thẻ thông báo (/Notification/Index),"TC ID: TC_NOTI_005
+Scenario ID: TS_NOTI_002
+Module: Notification
+Role: Ứng viên / Nhà tuyển dụng
+Loại (GUI/Function): GUI
+Người thực hiện: HUỲNH MINH KHÔI
+Kết quả (Status): Fail
+Defect ID: BUG-NOTI-002
+
+--- Pre-conditions ---
+Đã đăng nhập. Trong bảng jn_notifications, các thông báo thật từ ID=7 đến ID=77 đều lưu cột created_at dưới dạng chuỗi giờ máy chủ quốc tế (ví dụ: '2026-07-31T06:01:13.465238Z').
+
+--- Test Steps ---
+1. Mở trang /Notification/Index.
+2. Quan sát góc phải trên của từng thẻ thông báo (dòng 121 file Notification/Index.cshtml).
+
+--- Test Data ---
+created_at = '2026-07-31T06:01:13.465238Z'
+
+--- Expected Result ---
+Thời gian gửi thông báo phải được định dạng lại dễ đọc theo giờ Việt Nam (ví dụ: '31/07/2026 13:01' hoặc '10 phút trước').
+
+--- Actual Result ---
+Không đạt (Fail): Giao diện (Notification/Index.cshtml dòng 121) in trực tiếp chuỗi thô '@noti.CreatedAt' ra màn hình mà không định dạng lại, khiến người dùng nhìn thấy dãy chữ số kỹ thuật dài ngoằng '2026-07-31T06:01:13.465238Z' kèm phần triệu giây rất rối mắt.",Low,Notification
+Bug,[BUG][TC_NOTI_006] Kiểm tra F12 hiển thị biểu tượng (icon) phân loại thông báo theo cột Type trong bảng jn_notifications,"TC ID: TC_NOTI_006
+Scenario ID: TS_NOTI_002
+Module: Notification
+Role: Ứng viên / Nhà tuyển dụng
+Loại (GUI/Function): GUI
+Người thực hiện: HUỲNH MINH KHÔI
+Kết quả (Status): Fail
+Defect ID: BUG-NOTI-003
+
+--- Pre-conditions ---
+Đã đăng nhập. Kiểm tra bảng jn_notifications thấy các thông báo thật do hệ thống tạo có cột Type lưu chữ hoa đầu: 'Application' (9 dòng), 'Chat' (6 dòng), 'System' (56 dòng).
+
+--- Test Steps ---
+1. Mở trang /Notification/Index.
+2. Quan sát biểu tượng hình tròn bên trái các thông báo 'Cập nhật trạng thái hồ sơ' (Type='Application') và 'Tin nhắn mới' (Type='Chat').
+3. Bật F12 soi dòng 111-116 file Notification/Index.cshtml.
+
+--- Test Data ---
+Type = 'Application' (chữ A hoa) và Type = 'Chat' trong bảng jn_notifications
+
+--- Expected Result ---
+Thông báo ứng tuyển (Application) phải hiện icon cặp táp xanh '💼'; thông báo tin nhắn (Chat) hiện icon trò chuyện; thông báo khóa học hiện mũ tốt nghiệp '🎓'; thông báo hệ thống hiện bánh răng '⚙️'.
+
+--- Actual Result ---
+Không đạt (Fail): Soi F12 (Notification/Index.cshtml dòng 112-115) thấy code giao diện chỉ so sánh chữ thường: noti.Type == 'application' và noti.Type == 'course' (phân biệt chữ hoa/thường và quên hẳn loại 'Chat'). Trong khi đó code ở EmployerController lại lưu vào Database là 'Application' (chữ A viết hoa) và ChatController lưu là 'Chat'. Hệ quả là toàn bộ thông báo Ứng tuyển và Tin nhắn thật đều bị rơi vào nhánh mặc định và hiện nhầm thành icon bánh răng Hệ thống '⚙️'!",Medium,Notification

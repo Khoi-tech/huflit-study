@@ -1,0 +1,433 @@
+﻿Work Type,Summary,Description,Priority,Labels
+Story,"[TS_HOME_001] Kiểm tra hiển thị header và điều hướng bằng logo/menu (Trang Chủ, Tìm Việc, Khóa Học): trạng thái active, hành vi khi cuộn trang, điều hướng bằng bàn phím, nút Back/Forward","Scenario ID: TS_HOME_001
+Module / Feature: Header – Menu điều hướng chính
+Test Type: Functional / UI / Navigation
+
+Expected Outcome:
+Header hiển thị đầy đủ, menu điều hướng đúng trang và đúng trạng thái active, Back/Forward hoạt động ổn định
+
+Associated Test Cases:
+HOME_TC001, HOME_TC002, HOME_TC003, HOME_TC004, HOME_TC005, HOME_TC006, HOME_TC007, HOME_TC008",High,Home
+Story,"[TS_HOME_002] Kiểm tra header khi người dùng chưa đăng nhập: nút Login/Register, các menu yêu cầu đăng nhập (Công việc đã lưu, Khóa học đã lưu, Cá Nhân, Thông Báo) và luồng quay lại sau khi đăng nhập","Scenario ID: TS_HOME_002
+Module / Feature: Header – Trạng thái khách (Vãng lai)
+Test Type: Functional / Security
+
+Expected Outcome:
+Login/Register mở đúng form; các chức năng cá nhân yêu cầu đăng nhập và không lộ dữ liệu; đăng nhập xong được chuyển hướng hợp lý
+
+Associated Test Cases:
+HOME_TC009, HOME_TC010, HOME_TC011, HOME_TC012, HOME_TC013, HOME_TC014, HOME_TC015",High,Home
+Story,"[TS_HOME_003] Kiểm tra header và các menu cá nhân sau khi đăng nhập bằng tài khoản Candidate: thông tin tài khoản, Công việc đã lưu, Khóa học đã lưu, Cá Nhân, đăng xuất","Scenario ID: TS_HOME_003
+Module / Feature: Header – Trạng thái đã đăng nhập
+Test Type: Functional / Authorization
+
+Expected Outcome:
+Header phản ánh đúng trạng thái đã đăng nhập, các menu cá nhân hiển thị đúng dữ liệu của tài khoản, đăng xuất kết thúc phiên đúng
+
+Associated Test Cases:
+HOME_TC016, HOME_TC017, HOME_TC018, HOME_TC019, HOME_TC020",High,Home
+Story,[TS_HOME_004] Kiểm tra biểu tượng chuông thông báo ở header: hành vi khi chưa đăng nhập và hiển thị số lượng thông báo chưa đọc (badge) khi đã đăng nhập,"Scenario ID: TS_HOME_004
+Module / Feature: Header – Thông báo (biểu tượng chuông)
+Test Type: Functional / UI
+
+Expected Outcome:
+Chuông phản hồi đúng theo trạng thái đăng nhập và hiển thị đúng số thông báo chưa đọc
+
+Associated Test Cases:
+HOME_TC021, HOME_TC022",Medium,Home
+Story,"[TS_HOME_005] Kiểm tra nội dung banner chính ('Nâng tầm sự nghiệp của bạn'), mô tả và nút kêu gọi hành động TÌM VIỆC","Scenario ID: TS_HOME_005
+Module / Feature: Hero banner & nút TÌM VIỆC
+Test Type: Functional / UI
+
+Expected Outcome:
+Banner hiển thị đúng nội dung, nút TÌM VIỆC nổi bật và điều hướng đúng đến trang tìm việc
+
+Associated Test Cases:
+HOME_TC023, HOME_TC024, HOME_TC025",High,Home
+Story,"[TS_HOME_006] Kiểm tra khối 'Top Nhà Tuyển Dụng Hàng Đầu Tại Việt Nam' (Biti's, Viettel, Masan Group, VinFast, Vinamilk, FPT Software): logo, tên, căn chỉnh, hover và điều hướng đến trang công ty","Scenario ID: TS_HOME_006
+Module / Feature: Top nhà tuyển dụng hàng đầu tại Việt Nam
+Test Type: Functional / UI
+
+Expected Outcome:
+Hiển thị đủ logo và tên công ty, bố cục cân đối, có hiệu ứng hover và click điều hướng đúng đến trang nhà tuyển dụng
+
+Associated Test Cases:
+HOME_TC026, HOME_TC027, HOME_TC028, HOME_TC029, HOME_TC030",High,Home
+Story,[TS_HOME_007] Kiểm tra khối 'Việc làm theo ngành nghề': hiển thị icon từng danh mục và điều hướng lọc việc làm theo ngành,"Scenario ID: TS_HOME_007
+Module / Feature: Việc làm theo ngành nghề
+Test Type: Functional / UI
+
+Expected Outcome:
+Icon hiển thị đúng, click danh mục chuyển đến danh sách việc làm đã lọc theo ngành
+
+Associated Test Cases:
+HOME_TC031, HOME_TC032",High,Home
+Story,"[TS_HOME_008] Kiểm tra khối 'Việc làm theo địa điểm' (Hồ Chí Minh, Đà Nẵng, Hà Nội, Bình Dương): điều hướng và lọc việc làm theo địa điểm","Scenario ID: TS_HOME_008
+Module / Feature: Việc làm theo địa điểm
+Test Type: Functional / Navigation
+
+Expected Outcome:
+Click thẻ địa điểm chuyển đến danh sách việc làm đã lọc đúng theo địa điểm
+
+Associated Test Cases:
+HOME_TC033, HOME_TC034",High,Home
+Story,"[TS_AUTH_001] Đăng ký tài khoản ứng viên mới bằng Tên người dùng, Gmail & Mật khẩu và chọn vai trò muốn đăng ký","Scenario ID: TS_AUTH_001
+Module / Feature: Auth / Đăng ký
+Test Type: Functional
+
+Expected Outcome:
+Tạo tài khoản thành công, gửi email chứa link/OTP xác thực.
+
+Associated Test Cases:
+TC_AUTH_001 - TC_AUTH_027",High,Auth
+Story,[TS_AUTH_002] Nhập mã OTP từ Email để active tài khoản.,"Scenario ID: TS_AUTH_002
+Module / Feature: Auth / Xác thực Email
+Test Type: Functional
+
+Expected Outcome:
+Tài khoản chuyển trạng thái ""Đã xác thực"", mở khóa full chức năng.
+
+Associated Test Cases:
+TC_AUTH_028",High,Auth
+Story,[TS_AUTH_003] Khôi phục mật khẩu thông qua Email đã đăng ký.,"Scenario ID: TS_AUTH_003
+Module / Feature: Auth / Quên mật khẩu
+Test Type: Functional
+
+Expected Outcome:
+Hệ thống gửi link đặt lại mật khẩu; thay đổi mật khẩu thành công.
+
+Associated Test Cases:
+TC_AUTH_029 -TC_AUTH_030",High,Auth
+Story,[TS_CANDIDATE_001] Tạo CV trực tuyến từng bước theo Template có sẵn trên web.,"Scenario ID: TS_CANDIDATE_001
+Module / Feature: Profile / CV Builder
+Test Type: Functional
+
+Expected Outcome:
+Lưu thông tin các mục (Học vấn, Kinh nghiệm, Kỹ năng) và xuất được ra file PDF.
+
+Associated Test Cases:
+TC_CANDIDATE_004 - TC_CANDIDATE_021",High,Profile
+Story,"[TS_CANDIDATE_002] Tải CV cá nhân từ máy tính lên hệ thống (PDF, Word).","Scenario ID: TS_CANDIDATE_002
+Module / Feature: Profile / Upload CV
+Test Type: Functional
+
+Expected Outcome:
+File được tải lên, lưu trữ trên cloud, hệ thống tự động bóc tách (parse) text từ file.
+
+Associated Test Cases:
+TC_CANDIDATE_001, TC_CANDIDATE_002, TC_CANDIDATE_003",High,Profile
+Story,"[TS_CANDIDATE_003] Đặt 1 CV làm ""CV Mặc định"" và quản lý nhiều phiên bản CV khác nhau.","Scenario ID: TS_CANDIDATE_003
+Module / Feature: Profile / Quản lý CV
+Test Type: Functional
+
+Expected Outcome:
+Khi ứng tuyển nhanh, hệ thống sẽ tự động dùng ""CV Mặc định"".
+
+Associated Test Cases:
+TC_CANDIDATE_022",Medium,Profile
+Story,"[TS_CANDIDATE_004] Bật/tắt trạng thái ""Đang tìm việc"" (Open to work).","Scenario ID: TS_CANDIDATE_004
+Module / Feature: Profile / Trạng thái
+Test Type: Functional
+
+Expected Outcome:
+Khi bật, Nhà tuyển dụng (NTD) có thể search thấy hồ sơ trên ngân hàng ứng viên.
+
+Associated Test Cases:
+TC_CANDIDATE_023",High,Profile
+Story,"[TS_EMP_001] Kiểm tra cập nhật hồ sơ công ty (tên, logo URL, website, email, SĐT, quy mô, mô tả) tại /Employer/CompanyProfile.","Scenario ID: TS_EMP_001
+Module / Feature: Employer - Quản lý hồ sơ doanh nghiệp
+Test Type: Positive / Functional, Negative / Functional, Security / Functional
+
+Expected Outcome:
+Dữ liệu hợp lệ được lưu và hiển thị lại đúng; dữ liệu thiếu/sai định dạng bị chặn kèm thông báo; nội dung nhập được mã hóa an toàn.
+
+Associated Test Cases:
+TC_EMP_001, TC_EMP_002, TC_EMP_003, TC_EMP_004, TC_EMP_005, TC_EMP_006",High,Employer
+Story,"[TS_EMP_002] Kiểm tra form đăng tin /Employer/CreateJob: đăng hợp lệ, bỏ trống trường bắt buộc, sai định dạng, giá trị biên, XSS.","Scenario ID: TS_EMP_002
+Module / Feature: Employer - Đăng tin tuyển dụng - Nhập liệu & Validation
+Test Type: Positive / Functional, Negative / Functional, Boundary Value, Security / Functional
+
+Expected Outcome:
+Tin hợp lệ được tạo với trạng thái 'Đang chờ' duyệt; dữ liệu sai bị chặn, không tạo tin, không trừ Token.
+
+Associated Test Cases:
+TC_EMP_007, TC_EMP_008, TC_EMP_009, TC_EMP_010, TC_EMP_011, TC_EMP_012, TC_EMP_013, TC_EMP_014, TC_EMP_015",High,Employer
+Story,"[TS_EMP_003] Kiểm tra cơ chế trừ Token khi đăng tin (phí đăng + thời gian hiển thị + nhãn nổi bật), không đủ Token, phí hiển thị trên form, nút Lưu nháp.","Scenario ID: TS_EMP_003
+Module / Feature: Employer - Đăng tin tuyển dụng - Token & Lưu nháp
+Test Type: Positive / Functional, Negative / Functional, UI / Usability
+
+Expected Outcome:
+Token bị trừ đúng công thức và ghi vào lịch sử; không đủ Token thì chặn đăng; phí trên form khớp phí thực tế.
+
+Associated Test Cases:
+TC_EMP_016, TC_EMP_017, TC_EMP_018, TC_EMP_019",High,Employer
+Story,"[TS_EMP_004] Kiểm tra sửa tin, gia hạn hạn nộp, xóa tin (modal xác nhận) và quyền sở hữu tin tại /Employer/MyJobs, /Employer/EditJob.","Scenario ID: TS_EMP_004
+Module / Feature: Employer - Chỉnh sửa và xóa tin tuyển dụng
+Test Type: Positive / Functional, Negative / Functional, Security / Functional
+
+Expected Outcome:
+Chỉ chủ tin mới sửa/xóa được; thay đổi phản ánh đúng ở MyJobs và phía ứng viên.
+
+Associated Test Cases:
+TC_EMP_020, TC_EMP_021, TC_EMP_022, TC_EMP_023, TC_EMP_024, TC_EMP_025, TC_EMP_026, TC_EMP_027",High,Employer
+Story,"[TS_EMP_006] Kiểm tra xem ví, nhận Token miễn phí mỗi ngày (ClaimDailyToken), chặn nhận 2 lần/ngày, lịch sử biến động Token tại /Employer/Wallet.","Scenario ID: TS_EMP_006
+Module / Feature: Employer - Ví Token và nhận Token hằng ngày
+Test Type: Positive / Functional, Negative / Functional, Boundary Value
+
+Expected Outcome:
+Số dư, giao dịch, thông báo cập nhật đúng; mỗi ngày chỉ nhận 1 lần.
+
+Associated Test Cases:
+TC_EMP_029, TC_EMP_030, TC_EMP_031, TC_EMP_032, TC_EMP_033",High,Employer
+Story,"[TS_EMP_007] Kiểm tra tạo lệnh mua Token (BuyToken), gói không hợp lệ, gói ngừng bán, hủy lệnh, trạng thái lệnh sau khi Admin xử lý.","Scenario ID: TS_EMP_007
+Module / Feature: Employer - Mua gói Token
+Test Type: Positive / Functional, Negative / Functional
+
+Expected Outcome:
+Lệnh mua tạo ở trạng thái 'Đang chờ duyệt', số dư chỉ tăng sau khi Admin duyệt.
+
+Associated Test Cases:
+TC_EMP_034, TC_EMP_035, TC_EMP_036, TC_EMP_037, TC_EMP_038",High,Employer
+Story,"[TS_ADM_001] Kiểm tra Dashboard thống kê, danh sách Users, danh sách Employers, khóa/mở khóa và tìm kiếm tài khoản tại /Admin.","Scenario ID: TS_ADM_001
+Module / Feature: Admin - Quản trị tài khoản, nhà tuyển dụng và dashboard
+Test Type: Positive / Functional, UI / Usability
+
+Expected Outcome:
+Số liệu thống kê khớp CSDL; danh sách hiển thị đủ cột, không lỗi khi dữ liệu null.
+
+Associated Test Cases:
+TC_ADM_001, TC_ADM_002, TC_ADM_003, TC_ADM_004, TC_ADM_005",Medium,Admin
+Story,[TS_ADM_002] Kiểm tra Duyệt / Từ chối / Xóa tin tại /Admin/Jobs và ảnh hưởng của trạng thái tin đến phía ứng viên và nhà tuyển dụng.,"Scenario ID: TS_ADM_002
+Module / Feature: Admin - Duyệt bài đăng tuyển dụng
+Test Type: Positive / Functional, Negative / Functional
+
+Expected Outcome:
+Tin chỉ hiển thị cho ứng viên khi được duyệt; nhà tuyển dụng nhận thông báo; xóa tin có xác nhận.
+
+Associated Test Cases:
+TC_ADM_006, TC_ADM_007, TC_ADM_008, TC_ADM_009, TC_ADM_010, TC_ADM_011",High,Admin
+Story,"[TS_ADM_003] Kiểm tra danh sách lệnh mua Token, Duyệt (cộng Token), Từ chối, lọc theo trạng thái tại /Admin/TokenTransactions.","Scenario ID: TS_ADM_003
+Module / Feature: Admin - Phê duyệt giao dịch nạp Token
+Test Type: Positive / Functional, Negative / Functional, Boundary Value
+
+Expected Outcome:
+Duyệt thì cộng đúng Token đúng 1 lần; từ chối thì không cộng; thông báo gửi đúng nhà tuyển dụng.
+
+Associated Test Cases:
+TC_ADM_012, TC_ADM_013, TC_ADM_014, TC_ADM_015, TC_ADM_016, TC_ADM_017, TC_ADM_018",High,Admin
+Story,"[TS_ADM_004] Kiểm tra phân quyền: chưa đăng nhập, tài khoản ứng viên/nhà tuyển dụng truy cập trang Admin, ứng viên truy cập trang Employer, CSRF.","Scenario ID: TS_ADM_004
+Module / Feature: Admin - Kiểm soát truy cập khu vực Admin và Employer
+Test Type: Security / Functional
+
+Expected Outcome:
+Chỉ đúng vai trò mới truy cập và thao tác được; người dùng không đủ quyền bị chặn (401/403 hoặc chuyển hướng).
+
+Associated Test Cases:
+TC_ADM_019, TC_ADM_020, TC_ADM_021, TC_ADM_022, TC_ADM_023",High,Admin
+Story,"[TS_JOB_001] Kiểm tra tìm kiếm việc làm theo tên công việc, tên công ty, kỹ năng (Tags), địa điểm và xử lý khi gõ dư khoảng trắng hoặc ký tự lạ.","Scenario ID: TS_JOB_001
+Module / Feature: Job / Tìm kiếm việc làm
+Test Type: Function & GUI
+
+Expected Outcome:
+Tìm ra đúng các công việc khớp từ khóa trong bảng dữ liệu (jn_jobs), tự động cắt khoảng trắng thừa ở hai đầu và hiển thị danh sách gợi ý địa điểm chuẩn xác.
+
+Associated Test Cases:
+TC_JOB_001, TC_JOB_002, TC_JOB_003, TC_JOB_004, TC_JOB_005, TC_JOB_047, TC_JOB_050, TC_JOB_053",High,Job
+Story,"[TS_JOB_002] Kiểm tra bộ lọc theo Kinh nghiệm, Loại công việc (Toàn thời gian, Bán thời gian, Remote), Mức lương và kết hợp nhiều bộ lọc cùng lúc.","Scenario ID: TS_JOB_002
+Module / Feature: Job / Bộ lọc việc làm bên trái
+Test Type: Function & GUI
+
+Expected Outcome:
+Các ô tích chọn trên giao diện (F12) khớp hoàn toàn với dữ liệu lưu trong bảng jn_jobs; lọc mức lương hiểu đúng cả tiền Việt lẫn tiền Đô và báo lỗi khi nhập lương tối thiểu lớn hơn lương tối đa.
+
+Associated Test Cases:
+TC_JOB_006, TC_JOB_007, TC_JOB_008, TC_JOB_009, TC_JOB_010, TC_JOB_051, TC_JOB_052",High,Job
+Story,"[TS_JOB_003] Kiểm tra chia trang danh sách việc làm (mỗi trang 5 việc), giữ nguyên bộ lọc khi sang trang mới, xử lý khi gõ số trang âm/quá lớn và sắp xếp Mới nhất / Lương cao nhất.","Scenario ID: TS_JOB_003
+Module / Feature: Job / Phân trang & Sắp xếp
+Test Type: Function & GUI
+
+Expected Outcome:
+Mỗi trang hiện đúng 5 việc làm; chuyển trang không bị mất điều kiện lọc; số trang âm tự đưa về trang 1; sắp xếp lương cao nhất tính đúng thứ tự giữa tiền Đô và tiền Việt.
+
+Associated Test Cases:
+TC_JOB_011, TC_JOB_012, TC_JOB_013, TC_JOB_014, TC_JOB_015, TC_JOB_046",Medium,Job
+Story,"[TS_JOB_004] Kiểm tra màn hình chi tiết công việc (/Job/Details/{id}), xử lý khi gõ mã công việc không tồn tại, hiển thị việc làm liên quan và đổi trạng thái nút khi đã nộp đơn.","Scenario ID: TS_JOB_004
+Module / Feature: Job / Xem chi tiết việc làm
+Test Type: Function & GUI
+
+Expected Outcome:
+Hiển thị đầy đủ thông tin công việc đang mở; báo lỗi 404 nếu mã công việc không có trong bảng jn_jobs; nút 'Ứng tuyển ngay' tự khóa thành 'Đã ứng tuyển' nếu ứng viên đã nộp đơn.
+
+Associated Test Cases:
+TC_JOB_016, TC_JOB_017, TC_JOB_018, TC_JOB_019, TC_JOB_054",High,Job
+Story,"[TS_JOB_005] Kiểm tra bấm nút trái tim để Lưu / Bỏ lưu việc làm vào bảng jn_saved_jobs khi đã đăng nhập, khi chưa đăng nhập và khi gửi mã công việc không tồn tại.","Scenario ID: TS_JOB_005
+Module / Feature: Job / Lưu việc làm yêu thích
+Test Type: Function & GUI
+
+Expected Outcome:
+Khi bấm Lưu, trái tim đổi sang màu đỏ và thêm 1 dòng vào bảng jn_saved_jobs; bấm lần 2 thì xóa khỏi bảng; khách chưa đăng nhập được báo nhắc đăng nhập rõ ràng.
+
+Associated Test Cases:
+TC_JOB_020, TC_JOB_021, TC_JOB_022, TC_JOB_023, TC_JOB_024, TC_JOB_049",Medium,Job
+Story,"[TS_JOB_006] Kiểm tra gửi biểu mẫu ứng tuyển (/Job/ApplyPost) có chọn CV, để trống thư giới thiệu, không chọn CV, chặn nộp trùng 2 lần và chống chèn mã độc vào thư giới thiệu.","Scenario ID: TS_JOB_006
+Module / Feature: Job / Nộp hồ sơ ứng tuyển
+Test Type: Function
+
+Expected Outcome:
+Bắt buộc ứng viên phải chọn CV mới cho nộp; lưu đơn mới vào bảng jn_applications, cộng thêm 1 vào cột số người ứng tuyển (applied_count) và chặn nộp trùng vào cùng một công việc.
+
+Associated Test Cases:
+TC_JOB_025, TC_JOB_026, TC_JOB_027, TC_JOB_028, TC_JOB_029, TC_JOB_030, TC_JOB_048",High,Job
+Story,[TS_JOB_007] Kiểm tra ẩn các tin tuyển dụng chưa được duyệt (Pending/Draft/Rejected) hoặc đã qua ngày hết hạn (expired_at) khỏi danh sách tìm việc và chặn nộp đơn qua đường dẫn trực tiếp.,"Scenario ID: TS_JOB_007
+Module / Feature: Job / Kiểm soát tin chờ duyệt & hết hạn
+Test Type: Function
+
+Expected Outcome:
+Các tin chưa duyệt hoặc đã hết hạn trong bảng jn_jobs không xuất hiện trên trang tìm việc và người dùng không thể mở trang nộp đơn của các tin đó.
+
+Associated Test Cases:
+TC_JOB_031, TC_JOB_032, TC_JOB_033",High,Job
+Story,"[TS_JOB_008] Kiểm tra giao diện trang nộp hồ sơ (/Job/Apply/{id}): ô chọn danh sách CV có sẵn, thông báo khi tài khoản chưa tải CV nào và khung tóm tắt thông tin công việc ở đầu trang.","Scenario ID: TS_JOB_008
+Module / Feature: Job / Giao diện biểu mẫu Ứng tuyển
+Test Type: GUI
+
+Expected Outcome:
+Hiển thị đúng danh sách các file CV của ứng viên từ bảng jn_user_cvs; hiện khung nhắc tải CV nếu chưa có; phần đầu trang hiển thị đủ Logo, Tên việc, Tên công ty và Mức lương.
+
+Associated Test Cases:
+TC_JOB_034, TC_JOB_035, TC_JOB_036",Medium,Job
+Story,"[TS_JOB_009] Kiểm tra trang danh sách Công việc đã lưu (/Job/SavedJobs): bấm nút Bỏ lưu, bấm xem chi tiết, giao diện khi danh sách trống và kiểm tra hiển thị các tin đã hết hạn.","Scenario ID: TS_JOB_009
+Module / Feature: Job / Trang Công việc đã lưu
+Test Type: Function & GUI
+
+Expected Outcome:
+Hiển thị đúng các việc đã lưu trong bảng jn_saved_jobs; bấm Bỏ lưu thì thẻ biến mất ngay; khi chưa lưu việc nào thì hiện khung thông báo trống thân thiện.
+
+Associated Test Cases:
+TC_JOB_037, TC_JOB_038, TC_JOB_039, TC_JOB_055",Medium,Job
+Story,[TS_JOB_010] Kiểm tra người dùng chưa đăng nhập (Khách vãng lai) bấm vào menu Tìm Việc (/Job/Index) hoặc xem chi tiết một công việc (/Job/Details/{id}).,"Scenario ID: TS_JOB_010
+Module / Feature: Job / Quyền xem việc làm của Khách
+Test Type: Function
+
+Expected Outcome:
+Khách chưa đăng nhập vẫn xem được danh sách và nội dung công việc công khai; chỉ khi nào bấm 'Ứng tuyển' hoặc 'Lưu tin' mới yêu cầu đăng nhập.
+
+Associated Test Cases:
+TC_JOB_040",High,Job
+Story,"[TS_JOB_011] Kiểm tra bằng F12 các nút phụ trên trang chi tiết việc làm (/Job/Details/{id}): nút Chia sẻ, Báo cáo, Xem hồ sơ công ty, Đăng ký nhận email và bấm vào thẻ Việc làm liên quan.","Scenario ID: TS_JOB_011
+Module / Feature: Job / Các nút phụ trên trang Chi tiết
+Test Type: Function & GUI
+
+Expected Outcome:
+Tất cả các nút phụ trên giao diện đều có gắn đường dẫn hoặc hàm xử lý thật; bấm vào thẻ Việc làm liên quan mở được trang chi tiết của việc làm đó.
+
+Associated Test Cases:
+TC_JOB_041, TC_JOB_042, TC_JOB_043, TC_JOB_044",Medium,Job
+Story,[TS_JOB_012] Kiểm tra đường dẫn bấm xem lại chi tiết công việc từ mục 'Việc làm đã lưu' và 'Việc làm đã ứng tuyển' trong trang Hồ sơ cá nhân (/Profile).,"Scenario ID: TS_JOB_012
+Module / Feature: Job / Liên kết xem việc làm từ Hồ sơ
+Test Type: Function & GUI
+
+Expected Outcome:
+Đường dẫn trỏ đúng về '/Job/Details/{id}' và mở được trang chi tiết công việc, không bị lỗi 404 Không tìm thấy trang.
+
+Associated Test Cases:
+TC_JOB_045",High,Job
+Story,"[TS_CRS_001] Kiểm tra tìm kiếm khóa học theo tên khóa học, trung tâm đào tạo, kỹ năng (Tags), địa điểm, lọc theo khoảng giá ($) và chia trang 5 khóa học/trang.","Scenario ID: TS_CRS_001
+Module / Feature: Course / Tìm kiếm & Lọc giá khóa học
+Test Type: Function & GUI
+
+Expected Outcome:
+Tìm đúng khóa học trong bảng jn_courses; lọc giá tiền chính xác không bị xung đột giữa USD và VNĐ; mỗi trang hiển thị đúng tối đa 5 khóa học.
+
+Associated Test Cases:
+TC_CRS_001, TC_CRS_002, TC_CRS_003, TC_CRS_004, TC_CRS_005, TC_CRS_022",Medium,Course
+Story,"[TS_CRS_002] Kiểm tra trang chi tiết khóa học (/Course/Detail/{id}), xử lý khi mã khóa học không tồn tại, bấm trái tim Lưu / Bỏ lưu khóa học và trang Khóa học đã lưu (/Course/SavedCourses).","Scenario ID: TS_CRS_002
+Module / Feature: Course / Xem chi tiết & Lưu khóa học
+Test Type: Function & GUI
+
+Expected Outcome:
+Hiển thị đầy đủ nội dung khóa học; tự quay về danh sách kèm thông báo nếu mã không tồn tại; lưu và bỏ lưu cập nhật đúng vào bảng jn_saved_courses.
+
+Associated Test Cases:
+TC_CRS_006, TC_CRS_007, TC_CRS_008, TC_CRS_009, TC_CRS_025",Medium,Course
+Story,"[TS_CRS_003] Kiểm tra bấm nút 'Đăng ký ngay' trên trang chi tiết khóa học: mở link đăng ký ở tab mới, cộng thêm 1 vào cột click_count trong bảng jn_courses và khóa nút khi khóa học chưa có link.","Scenario ID: TS_CRS_003
+Module / Feature: Course / Đếm lượt bấm & Mở link đăng ký
+Test Type: Function & GUI
+
+Expected Outcome:
+Khóa học có link đăng ký (như ID=16) khi bấm sẽ mở tab mới và tăng click_count thêm 1; khóa học chưa có link (như ID=1) thì nút bị làm mờ và ghi 'Khóa học hiện chưa mở đăng ký'.
+
+Associated Test Cases:
+TC_CRS_010, TC_CRS_011, TC_CRS_012, TC_CRS_013",Medium,Course
+Story,"[TS_CRS_004] Kiểm tra bằng F12 các ô lọc Thời gian học, Cách học (Online/Offline), Sắp xếp, số lượt xem trên trang chi tiết, phân trang âm và hiển thị giá tiền.","Scenario ID: TS_CRS_004
+Module / Feature: Course / Kiểm tra F12 Bộ lọc & Giao diện
+Test Type: Function & GUI
+
+Expected Outcome:
+Các bộ lọc trên giao diện phải gửi dữ liệu lên máy chủ để lọc thật; số lượt xem trên trang chi tiết phải lấy đúng từ cột click_count trong Database thay vì viết chữ cố định.
+
+Associated Test Cases:
+TC_CRS_015, TC_CRS_016, TC_CRS_017, TC_CRS_018, TC_CRS_020, TC_CRS_021, TC_CRS_023, TC_CRS_024",Medium,Course
+Story,[TS_CRS_005] Kiểm tra khách chưa đăng nhập truy cập trang Khóa học (/Course/Index) và kiểm tra nút Xem chi tiết khóa học (icon con mắt) từ trang quản lý của Nhà tuyển dụng (/Employer/MyCourses).,"Scenario ID: TS_CRS_005
+Module / Feature: Course / Quyền xem của Khách & Link từ NTD
+Test Type: Function & GUI
+
+Expected Outcome:
+Khách xem được danh sách khóa học công khai; nút xem chi tiết từ trang Nhà tuyển dụng trỏ đúng về '/Course/Detail/{id}' không bị lỗi 404.
+
+Associated Test Cases:
+TC_CRS_014, TC_CRS_019",Medium,Course
+Story,"[TS_CHAT_001] Kiểm tra danh sách tin nhắn (/Chat/Index), tạo phòng chat sau khi nộp đơn, chặn chat khi chưa nộp đơn, không tạo phòng trùng lặp và chặn người lạ xem trộm phòng chat.","Scenario ID: TS_CHAT_001
+Module / Feature: Chat / Mở phòng chat & Bảo mật
+Test Type: Function & GUI
+
+Expected Outcome:
+Chỉ Ứng viên đã nộp đơn và Nhà tuyển dụng của công việc đó mới tạo và mở được phòng chat trong bảng jn_conversations; người thứ ba gõ link vào sẽ bị chặn (lỗi 403).
+
+Associated Test Cases:
+TC_CHAT_001, TC_CHAT_002, TC_CHAT_003, TC_CHAT_004, TC_CHAT_005, TC_CHAT_017, TC_CHAT_018",High,Chat
+Story,"[TS_CHAT_002] Kiểm tra gửi tin nhắn mới vào bảng jn_messages, chặn gửi tin nhắn rỗng/toàn dấu cách, tự cắt khi gõ quá 1000 ký tự, tải tin nhắn qua F12 Network và chặn người lạ gửi tin.","Scenario ID: TS_CHAT_002
+Module / Feature: Chat / Gửi nhận & Giới hạn tin nhắn
+Test Type: Function & GUI
+
+Expected Outcome:
+Tin nhắn gửi thành công được lưu vào bảng jn_messages và cập nhật tin cuối trong jn_conversations; tin rỗng bị chặn; tin quá 1000 ký tự được cắt gọn an toàn.
+
+Associated Test Cases:
+TC_CHAT_006, TC_CHAT_007, TC_CHAT_008, TC_CHAT_009, TC_CHAT_010, TC_CHAT_019",High,Chat
+Story,"[TS_CHAT_003] Kiểm tra tự động tạo thông báo mới trong bảng jn_notifications khi gửi tin nhắn, phân biệt màu bong bóng chat hai bên và kiểm tra đường dẫn vào trang Chat từ thanh menu.","Scenario ID: TS_CHAT_003
+Module / Feature: Chat / Thông báo tin nhắn & Giao diện chat
+Test Type: Function & GUI
+
+Expected Outcome:
+Gửi tin nhắn tạo ngay 1 dòng thông báo cho đối phương; khung chat bên gửi màu xanh nằm bên phải, bên nhận màu xám nằm bên trái; thanh menu có nút vào trang Tin nhắn.
+
+Associated Test Cases:
+TC_CHAT_011, TC_CHAT_012, TC_CHAT_013, TC_CHAT_020",Medium,Chat
+Story,"[TS_CHAT_004] Kiểm tra tính năng tự tải tin nhắn mới mỗi 5 giây (F12 Network), cập nhật cột đã đọc (is_read) trong bảng jn_messages, ảnh đại diện mặc định khi trống và chống mã độc.","Scenario ID: TS_CHAT_004
+Module / Feature: Chat / Tự động làm mới 5s, Đã đọc & Ảnh đại diện
+Test Type: Function & GUI
+
+Expected Outcome:
+Tin nhắn tự cập nhật sau 5 giây đúng múi giờ Việt Nam; cột is_read trong jn_messages chuyển thành true khi đã xem; ảnh đại diện mặc định không bị lỗi 404 ảnh vỡ.
+
+Associated Test Cases:
+TC_CHAT_014, TC_CHAT_015, TC_CHAT_016",Medium,Chat
+Story,"[TS_NOTI_001] Kiểm tra chặn khách chưa đăng nhập, tải danh sách thông báo riêng + thông báo chung từ bảng jn_notifications, đánh dấu đã đọc (is_read), bấm xem chi tiết và bảo mật giữa các tài khoản.","Scenario ID: TS_NOTI_001
+Module / Feature: Notification / Hiển thị & Chức năng Thông báo
+Test Type: Function
+
+Expected Outcome:
+Hiển thị đầy đủ thông báo của tài khoản đang đăng nhập và thông báo chung toàn hệ thống; cập nhật trạng thái đã đọc khi bấm xem và không lộ thông báo của người khác.
+
+Associated Test Cases:
+TC_NOTI_001, TC_NOTI_002, TC_NOTI_003, TC_NOTI_009, TC_NOTI_010, TC_NOTI_012",High,Notification
+Story,"[TS_NOTI_002] Kiểm tra bằng F12 trên trang /Notification/Index: biểu tượng quả chuông trên thanh Header, hộp chọn Sắp xếp, định dạng ngày giờ, màu sắc thông báo chưa đọc và icon phân loại theo Type.","Scenario ID: TS_NOTI_002
+Module / Feature: Notification / Kiểm tra F12 Giao diện Thông báo
+Test Type: GUI
+
+Expected Outcome:
+Biểu tượng chuông trên Header bấm vào mở được trang thông báo; hộp Sắp xếp hoạt động thật; ngày giờ hiển thị dễ đọc; icon phân loại hiển thị đúng cho cả Application, Chat, Course và System.
+
+Associated Test Cases:
+TC_NOTI_004, TC_NOTI_005, TC_NOTI_006, TC_NOTI_007, TC_NOTI_008, TC_NOTI_011",Medium,Notification
