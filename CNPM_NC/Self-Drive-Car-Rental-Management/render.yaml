@@ -1,0 +1,27 @@
+services:
+  - type: web
+    name: velora-car-rental-api
+    runtime: docker
+    rootDir: CarRental.API
+    dockerfilePath: ./Dockerfile
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: ASPNETCORE_ENVIRONMENT
+        value: Production
+      - key: EnableSwagger
+        value: "true"
+      - key: ConnectionStrings__DefaultConnection
+        sync: false
+      - key: Jwt__Key
+        sync: false
+      - key: Jwt__Issuer
+        value: CarRental.API
+      - key: Jwt__Audience
+        value: CarRental.Web
+      - key: Supabase__Url
+        sync: false
+      - key: Supabase__ServiceRoleKey
+        sync: false
+      - key: VietQR__WebhookSecret
+        sync: false
